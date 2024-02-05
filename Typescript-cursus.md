@@ -2,6 +2,7 @@ Welcome to the Stage wiki!
 
 # Kick-off
 > 25-09-2023 · `Mohamed
+
 Vandaag op de eerste dag van mijn stage heb ik eerst kennis gemaakt met Carianne van Zoest die mij en de andere stagiares een korte beschrijving gaf over Move en hoe het bedrijfsstructuur in elkaar zat. Hierna hebben een rondleiding gekregen van het gebouw waarna we onszelf aan iedereen hebben voorgesteld. Ook werden wij tijdens de rondleiding voorgesteld aan onze buddy's en kregen we ook te zien wat onze werkplek zou zijn de aankomende periode. Iedereen kreeg ook een tas met merch en een laptop met een muis en toetsenbord. 
 
 Ik heb een half uur de tijd gekregen om mijn applicaties te installeren die ik nodig zou gaan moeten hebben en ging daarna met mijn buddy in gesprek die vertelde wat ik vandaag kon gaan doen en wat er voor me te wachten staat. Ik heb als eerst de taak gekregen om een typescript cursus te volgen, hierna kon ik aan de slag met een kleine opdracht die ik in nextJS moet gaan maken. Mijn buddy moest om aangenomen te worden bij Move deze opdracht ook maken 4 maanden geleden. 

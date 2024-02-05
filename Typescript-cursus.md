@@ -52,3 +52,11 @@ export const colorCode = (color: string) => {
 
 }
 ```
+
+## Resistor colour duo
+
+Voor deze opdracht heb ik code meegenomen van de vorige opdracht en extra dingen toegevoegd. Hier kan je zien hoe ik de opdracht heb gemaakt:
+
+<img width="1436" alt="image" src="https://github.com/modous/Stage/assets/34092733/c38c71bc-5ccc-4ea6-a6dc-f9f36b8bf583">
+
+Zoals je ziet heb ik ook in comments uitgelegd wat ik precies doe en waarom. Ik maak een array van de parameters omdat ik 2 kleuren nodig heb. Als ik maar 1 kleur nodig zou hebben zou ik geen array hoeven te maken op lijn 6. Ik doe X10 om op het juiste cijfer te komen. 

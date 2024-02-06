@@ -257,7 +257,7 @@ Ik merk dat er een lijst aan tekens is die allemaal veranderd worden. Voor nu he
 Ik maak eerst een let aan met een lege string(ik gebruik let omdat de string verandert en dus niet hetzelfde blijft.: 
 
 ```typescript
-let rnaSequence = '';
+let rna = '';
 ```
 
 Daarna maak ik een for loop om door alle letters te gaan en die te gebruiken in mijn if statements:

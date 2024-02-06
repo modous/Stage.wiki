@@ -55,6 +55,53 @@ Voor deze opdracht heb ik code meegenomen van de vorige opdracht en extra dingen
 Zoals je ziet heb ik ook in comments uitgelegd wat ik precies doe en waarom. Ik maak een array van de parameters omdat ik 2 kleuren nodig heb. Als ik maar 1 kleur nodig zou hebben zou ik geen array hoeven te maken op lijn 6. Ik doe X10 om op het juiste cijfer te komen. 
 
 ## Resistor colour trio
+> 06-02-2024
 
+Voor deze opdracht heb ik weer code mee kunnen nemen van de opdracht. Maar nu moest ik ook gebruik maken van math.pow die ervoor zorgt dat je in machten kan berekenen. dit gebruik ik om zo op de nullen achter de basis getal te zetten. waarna ik met if else statements ervoor zorg dat ik de juiste uitput krijg van de "ohms". Ik leg in de code duidelijk uit met behulp van comments wat wat doet en hoe het werkt met voorbeelden:
+
+```typescript
+
+const COLORS = ["black", "brown", "red", "orange", "yellow", "green", "blue", "violet", "grey", "white"]
+//array with all the colors
+
+const colorCode = (color: string): number => COLORS.indexOf(color)
+//variable that gives all the colors in the array a number
+
+export function decodedResistorValue([color1, color2, color3]: string[]) {
+  //add 3 variables in the parameters for the 3 different colors that we are going to need.
+  
+  const mainValue = colorCode(color1) * 10 + colorCode(color2);
+    const zeros = Math.pow(10, colorCode(color3)); // Calculate the number of zeros
+  //Math.pow static method returns value of a base raised in value
+  // example: Math.pow(10, 3) = 10 * 10 * 10
+
+    let value = mainValue * zeros;
+  //example: 31 * 10000 = 310000
+    let unit = "ohms";
+  //define ohms
+  
+    if (value >= 1000000000) {
+        value /= 1000000000;
+        unit = "gigaohms";
+  //if the value is the same or higher than 1000000000 we divide by 1000000000 so that you get 31 instead of 31000000000 gigaohms
+      
+    } else if (value >= 1000000) {
+        value /= 1000000;
+        unit = "megaohms";
+  //we use the same check here    
+    } else if (value >= 1000) {
+        value /= 1000;
+        unit = "kiloohms";
+  //we use the same check here   
+    } else {
+        unit = "ohms";
+  //if the value is under a 1000 we just use ohms
+    }
+
+    return `${value} ${unit}`;
+  
+}
+```
+ 
 <img width="724" alt="image" src="https://github.com/modous/Stage/assets/34092733/215146c7-e59e-434e-9632-2e74a8b26672">
 

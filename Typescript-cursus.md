@@ -105,3 +105,11 @@ export function decodedResistorValue([color1, color2, color3]: string[]) {
  
 <img width="724" alt="image" src="https://github.com/modous/Stage/assets/34092733/215146c7-e59e-434e-9632-2e74a8b26672">
 
+
+## Leap
+
+Voor de opdracht om het schrikkeljaar te berekenen heb ik gebruik gemaakt van een if else statement. Ik gebruik % om de restwaarde na verdeling te berekenen. Als dit getal 0 is en het jaargetal gedeeld door 100 wordt gedaan en erna niet 0 terug geeft dan is het een schrikkeljaar. Ook moet er rekening worden gehouden dat als het jaargetal gedeeld door 400 gedaan wordt en het getal 0 terug geeft dan krijg je true terug. Het is even een breinbreker maak wel te doen.
+
+Hier onder mijn uitgewerkte code die op alle tests slaagd:
+
+<img width="1418" alt="image" src="https://github.com/modous/Stage/assets/34092733/c3865aaa-644b-43f9-88c8-4f1a8e144920">

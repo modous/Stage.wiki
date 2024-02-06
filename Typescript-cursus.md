@@ -241,3 +241,92 @@ Voor de opdracht om het schrikkeljaar te berekenen heb ik gebruik gemaakt van ee
 Hier onder mijn uitgewerkte code die op alle tests slaagd:
 
 <img width="1418" alt="image" src="https://github.com/modous/Stage/assets/34092733/c3865aaa-644b-43f9-88c8-4f1a8e144920">
+
+## RNA-Transcriptions
+
+Voor deze opdracht laat ik zien hoe ik te werk ga. Ik moet de letters veranderen dus ben ik begonnen met het maken van de parameter en de if else statements: 
+
+<img width="1426" alt="image" src="https://github.com/modous/Stage/assets/34092733/a172ec29-f7d7-4572-ab03-70daee2d5114">
+
+Zoals je ziet slaag ik op 4 tests maar faal ik er ook op 4. Wat ik dan doe is ik kijk naar wat de output is en wat de verwachte input zou moeten zijn:
+
+<img width="450" alt="image" src="https://github.com/modous/Stage/assets/34092733/cdfbc723-cf39-4c8c-9512-c402624bfdb9">
+
+Ik merk dat er een lijst aan tekens is die allemaal veranderd worden. Voor nu heb ik alleen 1 teken die hij steeds veranderd. Oftewel ik moet een for loop maken zodat ik alle letters kan laten zien.
+
+Ik maak eerst een let aan met een lege string(ik gebruik let omdat de string verandert en dus niet hetzelfde blijft.: 
+
+```typescript
+let rnaSequence = '';
+```
+
+Daarna maak ik een for loop om door alle letters te gaan en die te gebruiken in mijn if statements:
+
+```typescript
+for (let i = 0; i < dna.length; i++) {
+    //with this for loop statement i get all the letters that are in the DNA
+        const nucleotide = dna[i];
+    //I put the dna length into a variable. and use that variable for my if statements below
+```
+
+Ik stop de letters in een variabele en de if statement gaat elke keer opnieuw door alle letters tot de rna vol zit met de correcte letters.
+Hier zie je hoe ik mijn if statements heb gemaakt(die zitten overigens in mijn for loop omdat de if statement langs elke letter moet gaan):
+
+```typescript
+if(nucleotide === "C"){
+     //with this if statment i make sure that if a letter in the nucleotide matches the letter C that it will ad the letter G to the rna string
+     rna += "G"
+     //i use += to add the letter to the string. The check keeps happening until there are no more letters
+```
+
+buiten de for loop return ik de rna const die ik in het begin gemaakt heb:
+
+```typescsript
+return rna
+```
+
+Ik kreeg alleen nog een error van dat mijn string "invalid input DNA" niet goed teruggegeven werd, door mijn code zo aan te passen kwam ik wel door alle checks:
+
+```typescript
+throw new Error("Invalid input DNA.");
+```
+
+Hier de complete code na het oplossen van alle tests: 
+
+```typescript
+export function toRna(dna:string):string {
+  //I put a dna parameter in this function
+let rna = '';
+//I made a empty string in this variable. we are gonna fill this up later 😏
+  for (let i = 0; i < dna.length; i++) {
+    //with this for loop statement i get all the letters that are in the DNA
+        const nucleotide = dna[i];
+    //I put the dna length into a variable. and use that variable for my if statements below
+   if(nucleotide === "C"){
+     //with this if statment i make sure that if a letter in the nucleotide matches the letter C that it will ad the letter G to the rna string
+     rna += "G"
+     //i use += to add the letter to the string. The check keeps happening until there are no more letters
+   
+   }else if(nucleotide === "G"){
+     rna += "C"
+   }else if(nucleotide === "A"){
+    rna += "U"
+   } else if (nucleotide === "T") {
+        rna += "A"
+   } else{
+     throw new Error("Invalid input DNA.");
+   }
+  }
+//after it went trough all the letters and the rna has been filled with the correct letters it will return the rna.
+  return rna
+}
+
+```
+
+<img width="470" alt="image" src="https://github.com/modous/Stage/assets/34092733/20c98f59-7cc9-4d9b-b86b-7a146771267b">
+
+
+
+
+
+

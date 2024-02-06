@@ -1,5 +1,133 @@
 Welcome to the Stage wiki!
 
+# Verschillen javascript & typescript
+> 06-02-2024
+
+Ik heb even een kleine onderzoek gedaan naar wat de verschillen zijn tussen javascript en typescript. Ik heb hier een lijst met voorbeelden van hoe je code definieert in beide gevallen:
+
+## Static typing
+
+Javascript:
+```javascript
+let num = 10;
+```
+
+Typescript:
+```typescript
+let num: number = 10;
+```
+
+## Type Annotations
+
+Javascript:
+```javascript
+function greet(name) {
+    return "Hello, " + name;
+}
+```
+
+Typescript:
+```typescript
+function greet(name: string): string {
+    return "Hello, " + name;
+}
+```
+
+## Interfaces and Classes
+
+Javascript:
+```javascript
+let shape = {
+    area() {
+        throw new Error("Method 'area' must be implemented.");
+    }
+};
+
+class Circle {
+    constructor(radius) {
+        this.radius = radius;
+    }
+
+    area() {
+        return Math.PI * this.radius ** 2;
+    }
+}
+```
+
+Typescript:
+```typescript
+interface Shape {
+    area(): number;
+}
+
+class Circle implements Shape {
+    radius: number;
+
+    constructor(radius: number) {
+        this.radius = radius;
+    }
+
+    area(): number {
+        return Math.PI * this.radius ** 2;
+    }
+}
+```
+
+## Enums
+
+Javascript:
+```javascript
+const Color = {
+    Red: 0,
+    Green: 1,
+    Blue: 2
+};
+
+let myColor = Color.Green;
+console.log(myColor); // Output: 1
+```
+
+Typescript:
+```typescript
+enum Color {
+    Red,
+    Green,
+    Blue
+}
+
+let myColor: Color = Color.Green;
+console.log(myColor); // Output: 1
+```
+
+## Access Modifiers
+
+Javascript:
+```javascript
+
+function Car(speed) {
+    let _speed = speed;
+
+    this.accelerate = function() {
+        _speed += 10;
+    };
+}
+
+```
+
+Typescript:
+```typescript
+class Car {
+    private speed: number;
+
+    constructor(speed: number) {
+        this.speed = speed;
+    }
+
+    accelerate() {
+        this.speed += 10;
+    }
+}
+```
 
 # Typescript cursus 
 > 05-02-2024

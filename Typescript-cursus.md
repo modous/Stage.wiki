@@ -437,5 +437,95 @@ export function age(planet: string, seconds: number): number {
   return ageInYears
 }
 ```
+## Dnd-Characters
 
+Voor het maken van de dnd opdracht ben ik eerst begonnen met het definiëren van alle stats van de dnd karakter:
+
+```typescript
+export class DnDCharacter {
+  hitpoints: number
+  strength: number
+  dexterity: number
+  constitution: number
+  intelligence: number
+  wisdom: number
+  charisma: number
+//First i make all the different properties  which the value of it will be a number.
+```
+
+hierna heb ik een random getal laten genereren en laten afronden zodat het een heel getal wordt(dit zorgt voor de random getallen die elke stat krijgt): 
+
+```typescript
+public static generateAbilityScore(): number {
+    //I use public so i can use the method elsewhere in code and i use static so i can call it instantly in other classes.
+   return Math.floor(Math.random() * 6 + 3)
+  //By multiplying the random number wth 6 i am guaranteed with a outcode between 0 and 6 but because i also add +3 at the end the number can never be lower than 0
+  }
+```
+
+Daarna heb ik een constructor gemaakt om de stats allemaal een bepaalde random nummer te geven voor hitpoints hoeft dit niet die krijgt voor nu alleen + 10 zoals in de instructies beschreven staat:
+
+```typescript
+ constructor(){
+    this.strength = DnDCharacter.generateAbilityScore()
+    this.dexterity = DnDCharacter.generateAbilityScore()
+    this.constitution = DnDCharacter.generateAbilityScore()
+    this.intelligence = DnDCharacter.generateAbilityScore()
+    this.wisdom = DnDCharacter.generateAbilityScore()
+    this.charisma = DnDCharacter.generateAbilityScore()
+    this.hitpoints = 10
+```
+
+Nu krijgt elke DnDCharacter een eigen score voor elke stat. Wat er nu nog moet gebeuren is dat hitpoints een bepaalde modifier krijgt. Dit is op basis van de constitutie. Ik heb daar dus een bepaalde waarde nodig die in je constitutie staat. Dus im mijn berekening geef ik als parameter nu value mee:
+
+```typescript
+public static getModifierFor(Value: number): number {
+  return Math.floor((Value - 10) / 2)
+  //i use Math.floor to round the number up so i dont get 0.5 instead of 1 for example
+  }
+```
+
+Nu kan ik de modifier meegeven in de hitbox regel in de constructor:
+
+```typescript
+this.hitpoints = 10 + DnDCharacter.getModifierFor(this.constitution)
+```
+
+k haal dus de random getal op die de constitutie krijgt en gebruik die voor de getModifier berekening( -10 en /2).
+
+Zo ziet mijn code er uit:
+
+```typescript
+export class DnDCharacter {
+  hitpoints: number
+  strength: number
+  dexterity: number
+  constitution: number
+  intelligence: number
+  wisdom: number
+  charisma: number
+//First i make all the different properties  which the value of it will be a number.
+
+  constructor(){
+    this.strength = DnDCharacter.generateAbilityScore()
+    this.dexterity = DnDCharacter.generateAbilityScore()
+    this.constitution = DnDCharacter.generateAbilityScore()
+    this.intelligence = DnDCharacter.generateAbilityScore()
+    this.wisdom = DnDCharacter.generateAbilityScore()
+    this.charisma = DnDCharacter.generateAbilityScore()
+    this.hitpoints = 10 + DnDCharacter.getModifierFor(this.constitution)
+    //I make a constructor where i give the DnDCharacter the random generateAbilityScore with the method below.
+  }
+  public static generateAbilityScore(): number {
+    //I use public so i can use the method elsewhere in code and i use static so i can call it instantly in other classes.
+   return Math.floor(Math.random() * 6 + 3)
+  //By multiplying the random number wth 6 i am guaranteed with a outcode between 0 and 6 but because i also add +3 at the end the number can never be lower than 0
+  }
+
+  public static getModifierFor(Value: number): number {
+  return Math.floor((Value - 10) / 2)
+  //i use Math.floor to round the number up so i dont get 0.5 instead of 1 for example
+  }
+}
+```
 

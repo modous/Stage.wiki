@@ -326,7 +326,54 @@ let rna = '';
 <img width="470" alt="image" src="https://github.com/modous/Stage/assets/34092733/20c98f59-7cc9-4d9b-b86b-7a146771267b">
 
 
+## Space-age
 
+Voor deze opdracht kreeg je een leeftijd van een persoon in seconden en jij moest berekenen hoeveel dat is op verschillende planeten:
+<img width="464" alt="image" src="https://github.com/modous/Stage/assets/34092733/8bf85765-516d-40b0-9026-4ca4be6c1d58">
+
+
+Ik ben toen begonnen met het uitrekenen en laten zien van de leeftijd op aarde door middel van een switch case. Ik moet straks namelijk voor elk planeet een andere berekening uitvoeren:
+
+```typescript
+export function age(planet: string, seconds: number): number {
+
+  let ageInYears: number = 0
+  
+  switch(planet) { 
+   case "earth": { 
+      ageInYears = Number((seconds / 31557600).toFixed(2))
+     break
+   } 
+} 
+  return ageInYears
+}
+```
+
+De Number toFixed(2) zorgt ervoor dat hij afrond op 2 getallen achter de 0. 
+
+Voor het berekenen van de leeftijd in mercury jaren heb ik het zo aangepakt: 
+
+```typescript
+export function age(planet: string, seconds: number): number {
+
+  let ageInYears: number = 0
+  
+  switch(planet) { 
+  // I use planet which i get from the age function for my switch
+   case "earth": { 
+      ageInYears = Number((seconds / 31557600).toFixed(2))
+     break
+   } 
+    case "mercury":{
+     const mercuryOrbitalPeriod: number = 0.2408467;  
+  // this is the orbital period of Mercury in Earth years
+      ageInYears = Number((seconds / (31557600 * mercuryOrbitalPeriod)).toFixed(2));
+  // this is how i calculate the age in years in mercury.
+    }
+} 
+  return ageInYears
+}
+```
 
 
 

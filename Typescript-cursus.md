@@ -329,6 +329,7 @@ let rna = '';
 ## Space-age
 
 Voor deze opdracht kreeg je een leeftijd van een persoon in seconden en jij moest berekenen hoeveel dat is op verschillende planeten:
+
 <img width="464" alt="image" src="https://github.com/modous/Stage/assets/34092733/8bf85765-516d-40b0-9026-4ca4be6c1d58">
 
 

@@ -11,3 +11,8 @@ Ik heb een half uur de tijd gekregen om mijn applicaties te installeren die ik n
 Wij krijgen gedurende deze week allemaal onboarding meetings waarbij we kennis maken met alle afdelingen van Move. Vandaag als voorbeeld hebben wij kennis gemaakt met de QA(quality assurance) en de Android dev team. Tijdens deze meetings geven de afdelingen een kleine presentatie over wie zei zijn en wat ze doen binnen het bedrijf. Ook vertellen wij(de stagiaires) wie we zijn en wat we doen. Het gesprek wordt soms in het engels gehouden als er iemand bij zit die alleen engels spreekt. 
 
 Ook hebben wij een kleine security training gekregen waarbij alle procedures werden uitgelegd over wat je moet doen als er bijvoorbeeld een data lek is of wat je doet wanneer je je werkplek verlaat. Ook werd er verteld dat wij op moeten letten met wat wij op social media plaatsen en klanten soms niet willen dat wij ons werk voor hun openbaar plaatsen. Verder gaf de presentator 2 namen wie wij konden bereiken mocht er iets mis gaan.
+
+## UX/UI
+> 07-02-2024
+
+Vandaag zaten wij weer in een meeting maar dit keer met de hoofd van het design team. Die vertelde waaruit het team bestond (16) man verdeeld tussen de locaties Amsterdam en Zwolle. Ook vertelde ze wat ze deed en hoe ze als een team functioneren met de andere afdelingen waaronder het web development team. Ze vertelde dat hun werkten met het Atomic design en zo alles gestructureerd maken in Figma.

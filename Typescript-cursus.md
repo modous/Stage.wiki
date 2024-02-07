@@ -375,5 +375,65 @@ export function age(planet: string, seconds: number): number {
 }
 ```
 
+And after finishing all the cases i passed all the tests: 
+
+<img width="1428" alt="image" src="https://github.com/modous/Stage/assets/34092733/d1ffb196-9cba-43af-b940-e5cd13662275">
+
+
+My full code:
+
+```typescript
+export function age(planet: string, seconds: number): number {
+
+  let ageInYears: number = 0
+  
+  switch(planet) { 
+  // I use planet which i get from the age function for my switch
+  case "earth": { 
+      ageInYears = Number((seconds / 31557600).toFixed(2))
+     break
+   } 
+  case "mercury":{
+     const mercuryOrbitalPeriod: number = 0.2408467;  
+  // this is the orbital period of Mercury in Earth years
+      ageInYears = Number((seconds / (31557600 * mercuryOrbitalPeriod)).toFixed(2));
+  // this is how i calculate the age in years in mercury.
+    break
+    }
+  case "venus":{
+     const venusOrbitalPeriod: number = 0.61519726;  
+  //i will use the same calculation for every other planet, the only thing i change is the amount of earth years
+      ageInYears = Number((seconds / (31557600 * venusOrbitalPeriod)).toFixed(2));
+    break
+    }
+  case "mars":{
+     const marsOrbitalPeriod: number = 1.8808158;  
+      ageInYears = Number((seconds / (31557600 * marsOrbitalPeriod)).toFixed(2));
+    break
+    }
+  case "jupiter":{
+     const jupiterOrbitalPeriod: number = 11.862615;  
+      ageInYears = Number((seconds / (31557600 * jupiterOrbitalPeriod)).toFixed(2));
+    break
+    }
+  case "saturn":{
+     const saturnOrbitalPeriod: number = 29.447498;  
+      ageInYears = Number((seconds / (31557600 * saturnOrbitalPeriod)).toFixed(2));
+    break
+    } 
+  case "uranus":{
+     const uranusOrbitalPeriod: number = 84.016846;  
+      ageInYears = Number((seconds / (31557600 * uranusOrbitalPeriod)).toFixed(2));
+    break
+    }
+  case "neptune":{
+     const neptuneOrbitalPeriod: number = 164.79132;  
+      ageInYears = Number((seconds / (31557600 * neptuneOrbitalPeriod)).toFixed(2));
+    break
+    }
+} 
+  return ageInYears
+}
+```
 
 

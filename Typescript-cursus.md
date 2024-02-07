@@ -437,6 +437,8 @@ export function age(planet: string, seconds: number): number {
   return ageInYears
 }
 ```
+
+
 ## Dnd-Characters
 
 Voor het maken van de dnd opdracht ben ik eerst begonnen met het definiëren van alle stats van de dnd karakter:
@@ -528,4 +530,62 @@ export class DnDCharacter {
   }
 }
 ```
+
+## Darts
+
+Voor het maken van deze opdracht heb ik gekeken naar wat ik nodig had. Als eerst moest ik de X en Y waarde hebben om de specifieke positie van de dart te achterhalen.
+
+Ik heb hiervoor 2 nummers als parameters meegegeven x en y:
+
+```typescript
+export function score(x: number, y: number): number {
+```
+
+Hierna heb ik een variabele gemaakt waar ik de berekening van de x en y in stop:
+
+```typescript
+ const distance = Math.sqrt(x * x + y * y);
+// Calculate the distance from the origin to the point (x, y)
+```
+
+Daarna heb ik een switch gemaakt waar ik true in heb gezet zodat het een soort if else wordt. Hiermee krijg je per persoon maar 1 uitslag. Ik kijk of de distance een bepaalde waarde heeft en op basis daarvan geef ik iemand het aantal verdiende punten:
+
+```typescript
+ switch(true){
+//I use switch(true) to make it like an if else statement. So if case distance > 10 is true then it will return 0. The default is essentially the else.
+    case distance > 10:
+      return 0
+    case distance > 5:
+      return 1
+    case distance > 1:
+      return 5
+    default:
+      return 10
+ }
+```
+
+Hierbij mijn hele code:
+
+```typescript
+export function score(x: number, y: number): number {
+
+
+  const distance = Math.sqrt(x * x + y * y);
+// Calculate the distance from the origin(0,0) to the point (x, y)
+
+  switch(true){
+//I use switch(true) to make it like an if else statement. So if case distance > 10 is true then it will return 0. The default is essentially the else.
+    case distance > 10:
+      return 0
+    case distance > 5:
+      return 1
+    case distance > 1:
+      return 5
+    default:
+      return 10
+ }
+  
+}
+```
+<img width="1418" alt="image" src="https://github.com/modous/Stage/assets/34092733/0a06b643-8057-42b5-ab51-62fd0282d953">
 

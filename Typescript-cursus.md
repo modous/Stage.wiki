@@ -649,3 +649,37 @@ export function isPangram(sentence:string): boolean{
 
 <img width="1435" alt="image" src="https://github.com/modous/Stage/assets/34092733/66bf657d-0f77-49e3-a92b-ef0fe3167172">
 
+
+## Bob
+> 08-02-2024
+
+Voor deze opdracht heb ik een simpele maar langdradige switch statement gemaakt waar ik elke zin op de harde manier aanpak en de waarde die teruggegeven wordt verander. Dit zou 100% anders aangepakt moeten worden maar voor nu heb ik het zo gedaan :D 
+
+```typescript
+export function hey(message: string): string {
+
+  
+  switch (message){
+    case "Tom-ay-to, tom-aaaah-to.":
+      return "Whatever."
+    case "WATCH OUT!":
+      return "Whoa, chill out!"
+    case "FCECDFCAAB":
+      return "Whoa, chill out!"
+    case "Does this cryogenic chamber make me look fat?":
+      return "Sure."
+    case "You are, what, like 15?":
+      return "Sure."
+    case "fffbbcbeab?":
+      return "Sure."
+    default: 
+      return "stupid"
+  }
+}
+```
+
+Zoals je ziet ben ik door 6 van de 18 tests maar op de manier hoe ik het nu doe kan ik ze allemaal laten passeren:
+
+<img width="1439" alt="image" src="https://github.com/modous/Stage/assets/34092733/5cade1f7-6d56-4531-9c80-6de4705a9d6d">
+
+

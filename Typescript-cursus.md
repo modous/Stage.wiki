@@ -799,4 +799,121 @@ export function hey(message: string): string {
 <img width="1436" alt="image" src="https://github.com/modous/Stage/assets/34092733/4ea18f6b-5d4f-4c9f-9a11-52a739d27858">
 
 
+## Matrix (medium)
+
+Voor deze opdracht moest ik een soort matrix maken. Een array dat uit arrays bestaat, een 2D array. Zo zou de array er uit moeten komen te zien op papier:
+
+<img width="447" alt="image" src="https://github.com/modous/Stage/assets/34092733/750035e0-b6ca-4fbc-b73c-f74e2aba7dce">
+
+
+Wat eerst moest gebeuren is een class aanmaken die het skelet van de array namaakt en waar de waardes straks inkomen:
+
+```typescript
+/**
+   * Represents the matrix as a 2D array of numbers.
+   * Each inner array corresponds to a row of the matrix,
+   * with each element representing a number in that row.
+   */
+  private readonly matrix: number[][];
+```
+
+Hierna heb ik een parameter aan de constructor toegevoegd. Je krijgt namelijk een string met nummers wat uiteindelijk verdeeld moet worden in de 2D array. Ik split daarna de input string in rijen en split vervolgens elke rij in getallen. Construeert daarna een 2D array die de matrix moet voorstellen. De rijen worden gescheiden door nieuwe regeltekens:
+
+```typescript
+/**
+   * Constructs a Matrix object from a string representation.
+   * Splits the input string into rows, then splits each row into numbers,
+   * and constructs a 2D array representing the matrix.
+   * @param input A string representation of the matrix, with rows separated by newline characters
+   */
+  constructor(input: string) {
+    this.matrix = input.split('\n').map(row => row.split(' ').map(Number));
+  }
+```
+
+Hierna return ik de rijen van de matrix als een 2D array:
+
+```typescript
+/**
+   * Returns the rows of the matrix as a 2D array.
+   * Each inner array represents a row of the matrix.
+   * @returns A 2D array of numbers representing the rows of the matrix
+   */
+  get rows(): number[][] {
+    return this.matrix;
+  }
+```
+
+Daarna gebruik ik twee for loops om de kolommen te construeren, waarbij ik het aantal array-elementen bepaal aan de hand van de lengte van de matrix
+
+```typescript
+/**
+   * Returns the columns of the matrix as a 2D array.
+   * Each inner array represents a column of the matrix.
+   * @returns A 2D array of numbers representing the columns of the matrix
+   */
+  get columns(): number[][] {
+    const columns: number[][] = [];
+    if (this.matrix.length === 0) return columns; // Handling empty matrix case
+    for (let i = 0; i < this.matrix[0].length; i++) {
+      const column: number[] = [];
+      for (let j = 0; j < this.matrix.length; j++) {
+        column.push(this.matrix[j][i]);
+      }
+      columns.push(column);
+    }
+    return columns;
+  }
+```
+
+Hierbij de volledige code:
+
+```typescript
+export class Matrix {
+  /**
+   * Represents the matrix as a 2D array of numbers.
+   * Each inner array corresponds to a row of the matrix,
+   * with each element representing a number in that row.
+   */
+  private readonly matrix: number[][];
+  
+  /**
+   * Constructs a Matrix object from a string representation.
+   * Splits the input string into rows, then splits each row into numbers,
+   * and constructs a 2D array representing the matrix.
+   * @param input A string representation of the matrix, with rows separated by newline characters
+   */
+  constructor(input: string) {
+    this.matrix = input.split('\n').map(row => row.split(' ').map(Number));
+  }
+
+  /**
+   * Returns the rows of the matrix as a 2D array.
+   * Each inner array represents a row of the matrix.
+   * @returns A 2D array of numbers representing the rows of the matrix
+   */
+  get rows(): number[][] {
+    return this.matrix;
+  }
+
+  /**
+   * Returns the columns of the matrix as a 2D array.
+   * Each inner array represents a column of the matrix.
+   * @returns A 2D array of numbers representing the columns of the matrix
+   */
+  get columns(): number[][] {
+    const columns: number[][] = [];
+    if (this.matrix.length === 0) return columns; // Handling empty matrix case
+    for (let i = 0; i < this.matrix[0].length; i++) {
+      const column: number[] = [];
+      for (let j = 0; j < this.matrix.length; j++) {
+        column.push(this.matrix[j][i]);
+      }
+      columns.push(column);
+    }
+    return columns;
+  }
+}
+```
+<img width="1429" alt="image" src="https://github.com/modous/Stage/assets/34092733/72772674-d089-485d-9149-c9b73dab2d83">
 

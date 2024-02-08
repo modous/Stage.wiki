@@ -917,3 +917,4 @@ export class Matrix {
 ```
 <img width="1429" alt="image" src="https://github.com/modous/Stage/assets/34092733/72772674-d089-485d-9149-c9b73dab2d83">
 
+## Word count

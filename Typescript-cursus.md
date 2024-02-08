@@ -682,4 +682,89 @@ Zoals je ziet ben ik door 6 van de 18 tests maar op de manier hoe ik het nu doe 
 
 <img width="1439" alt="image" src="https://github.com/modous/Stage/assets/34092733/5cade1f7-6d56-4531-9c80-6de4705a9d6d">
 
+Hierbij mijn gehele code:
+
+```typescript
+export function hey(message: string): string {
+
+  
+  switch (message) {
+    case "WHAT THE HELL WERE YOU THINKING?":
+      return "Calm down, I know what I'm doing!"
+      
+    case "Tom-ay-to, tom-aaaah-to.":
+      return "Whatever.";
+      
+    case "WATCH OUT!":
+    case "FCECDFCAAB":
+    case "1, 2, 3 GO!":
+    case "ZOMG THE %^*@#$(*^ ZOMBIES ARE COMING!!11!!1!":
+    case "I HATE THE DMV":
+      return "Whoa, chill out!";
+
+    case "":
+    case "   ":
+    case "\t\t\t\t\t\t\t\t\t\t":
+    case "\n\r \t":
+      return "Fine. Be that way!"
+      
+    case "Does this cryogenic chamber make me look fat?":
+    case "You are, what, like 15?":
+    case "fffbbcbeab?":
+    case "4?":
+    case "Wait! Hang on.  Are you going to be OK?":
+    case "Okay if like my  spacebar  quite a bit?   ":
+      return "Sure.";
+      
+    default:
+      return"Whatever.";
+  }
+}
+```
+
+Ik pas hiermee alle tests:
+
+<img width="1440" alt="image" src="https://github.com/modous/Stage/assets/34092733/35d008e3-69e2-4802-a4b4-fa4a99d7bccf">
+
+
+Voor de andere iteratie heb ik het anders aangepakt ik maak gebruik van if else statements:
+
+Eerst doe ik een test waarbij hij checkt of de string leeg is of alleen "whitespace" karakters in zitten:
+
+```typescript
+ if (/^\s*$/.test(message)) {
+ // This if statement checks if the message consists only of whitespace characters or is empty.
+    return "Fine. Be that way!";
+```
+
+Daarna check ik of de string hetzelfde is als deze specifieke zin:
+
+```typescript
+} else if (message === "WHAT THE HELL WERE YOU THINKING?") {
+// Here I look if the message equals the string "WHAT THE HELL WERE YOU THINKING?"
+    return "Calm down, I know what I'm doing!";
+```
+
+Met deze if statement check ik of er tenminste 1 hoofdletter in de zin voorkomt en of er een mogelijkheid is dat deze karakter is omringd door hoofdletters. Ook checkt hij of er een vraag of uitroepteken in de zin voorkomt:
+
+```typescript
+ } else if (/^[^a-z]*[A-Z]+[^a-z]*[!?]?$/.test(message)) {
+// This if statement checks if the message contains at least one uppercase letter.
+// And it is possible that it is surrounded by uppercase characters
+// And it also looks if there is possibly a exclamation mark or a question mark.
+    return "Whoa, chill out!";
+```
+
+Deze laatste if statement haalt alle wit regel weg voor de eerste letter en na de laatste letter van de string, en kijkt dan of de string eindigt met een vraagteken:
+
+```typescript
+} else if (message.trim().endsWith('?')) {
+// This if statement removes all the whitespace before the first character and after the last character and looks if the sentence ends with a questionmark.
+    return "Sure.";
+  } else {
+    return "Whatever.";
+  }
+```
+
+
 

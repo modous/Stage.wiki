@@ -589,3 +589,63 @@ export function score(x: number, y: number): number {
 ```
 <img width="1418" alt="image" src="https://github.com/modous/Stage/assets/34092733/0a06b643-8057-42b5-ab51-62fd0282d953">
 
+
+## Pangram
+
+Voor deze opdracht heb ik weer even gekeken wat voor input er gegeven wordt. In dit geval is dat een string die ik sentence heb genoemd. Ik heb daarna een variabele aangemaakt waar het hele alphabet in zit:
+
+```typescript
+export function isPangram(sentence:string): boolean{
+//The input is a sentence in a string and I return a boolean(true or false)
+ const alphabet = "abcdefghijklmnopqrstuvwxyz"
+//made a variable that includes all the letters of the alphabet
+```
+
+Ook moest ik een variabele aanmaken waar ik de input die gebruikt wordt(sentence) lowerCase maak zodat je niet het probleem krijgt dat de hoofdletter M geen letter uit het alphabet is:
+
+```typescript
+  const lowerSentence = sentence.toLowerCase();
+// here I convert the input sentence to lowercase
+```
+
+Hierna ben ik een for loop gaan maken waar hij door elke letter in de alphabet variabele heen gaat. Ook maak ik een if statement die er voor zorgt dat elke letter in de sentence wordt gecheckt of die voorkomt in het alphabet. Als dit niet zo is returned hij "false":
+
+```typescript
+for (const letter of alphabet) {
+// here I go over every letter in the alphabet
+  
+        if (!lowerSentence.includes(letter)) {
+//check if the lowercase sentence includes every letter using ! 
+            return false;
+// If any letter is missing, return false
+        }
+    }
+```
+Buiten deze if statement return ik true en passeer ik alle tests, hierbij mijn volledige code:
+
+```typescript
+export function isPangram(sentence:string): boolean{
+//The input is a sentence in a string and I return a boolean(true or false)
+ const alphabet = "abcdefghijklmnopqrstuvwxyz"
+//made a variable that includes all the letters of the alphabet
+
+    
+    const lowerSentence = sentence.toLowerCase();
+// here I convert the input sentence to lowercase
+    
+    for (const letter of alphabet) {
+// here I go over every letter in the alphabet
+  
+        if (!lowerSentence.includes(letter)) {
+//check if the lowercase sentence includes every letter using ! 
+            return false;
+// If any letter is missing, return false
+        }
+    }
+// If all letters are found, return true
+    return true;
+}
+```
+
+<img width="1435" alt="image" src="https://github.com/modous/Stage/assets/34092733/66bf657d-0f77-49e3-a92b-ef0fe3167172">
+

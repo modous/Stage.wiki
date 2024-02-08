@@ -16,3 +16,8 @@ Ook hebben wij een kleine security training gekregen waarbij alle procedures wer
 > 07-02-2024
 
 Vandaag zaten wij weer in een meeting maar dit keer met de hoofd van het design team. Die vertelde waaruit het team bestond (16) man verdeeld tussen de locaties Amsterdam en Zwolle. Ook vertelde ze wat ze deed en hoe ze als een team functioneren met de andere afdelingen waaronder het web development team. Ze vertelde dat hun werkten met het Atomic design en zo alles gestructureerd maken in Figma.
+
+## IOS
+> 08-02-2024
+
+Vandaag was er weer een meeting ingepland met alle stagiares en nieuwe medewerkers om kennis te maken met het IOS team. Zei vertelden tijdens deze meeting wie zij zijn wat zij doen en hoe ze als team te werk gaan. Verder deed iedereen weer een voorstel rondje om van elkaar beter af te weten wat iedereen binnen het bedrijf doet.

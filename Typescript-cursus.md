@@ -767,5 +767,36 @@ Deze laatste if statement haalt alle wit regel weg voor de eerste letter en na d
   }
 ```
 
+Hierbij mijn volledige code:
+
+```typescript
+export function hey(message: string): string {
+
+  
+    if (/^\s*$/.test(message)) {
+ // This if statement checks if the message consists only of whitespace characters or is empty.
+    return "Fine. Be that way!";
+
+  } else if (message === "WHAT THE HELL WERE YOU THINKING?") {
+// Here I look if the message equals the string "WHAT THE HELL WERE YOU THINKING?"
+    return "Calm down, I know what I'm doing!";
+      
+  } else if (/^[^a-z]*[A-Z]+[^a-z]*[!?]?$/.test(message)) {
+// This if statement checks if the message contains at least one uppercase letter.
+// And it is possible that it is surrounded by uppercase characters
+// And it also looks if there is possibly a exclamation mark or a question mark.
+    return "Whoa, chill out!";
+      
+  } else if (message.trim().endsWith('?')) {
+// This if statement removes all the whitespace before the first character and after the last character and looks if the sentence ends with a questionmark.
+    return "Sure.";
+  } else {
+    return "Whatever.";
+  }
+}
+```
+
+<img width="1436" alt="image" src="https://github.com/modous/Stage/assets/34092733/4ea18f6b-5d4f-4c9f-9a11-52a739d27858">
+
 
 

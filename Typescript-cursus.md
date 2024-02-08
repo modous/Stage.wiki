@@ -726,6 +726,7 @@ Ik pas hiermee alle tests:
 
 <img width="1440" alt="image" src="https://github.com/modous/Stage/assets/34092733/35d008e3-69e2-4802-a4b4-fa4a99d7bccf">
 
+## Bob Iteratie 2
 
 Voor de andere iteratie heb ik het anders aangepakt ik maak gebruik van if else statements:
 

@@ -20,4 +20,7 @@ Vandaag zaten wij weer in een meeting maar dit keer met de hoofd van het design 
 ## IOS
 > 08-02-2024
 
-Vandaag was er weer een meeting ingepland met alle stagiares en nieuwe medewerkers om kennis te maken met het IOS team. Zei vertelden tijdens deze meeting wie zij zijn wat zij doen en hoe ze als team te werk gaan. Verder deed iedereen weer een voorstel rondje om van elkaar beter af te weten wat iedereen binnen het bedrijf doet.
+Vandaag was er weer een meeting ingepland met alle stagiares en nieuwe medewerkers om kennis te maken met het IOS team. Deze kon helaas niet doorgaan omdat de presentator ziek was.
+
+
+//Zei vertelden tijdens deze meeting wie zij zijn wat zij doen en hoe ze als team te werk gaan. Verder deed iedereen weer een voorstel rondje //om van elkaar beter af te weten wat iedereen binnen het bedrijf doet.

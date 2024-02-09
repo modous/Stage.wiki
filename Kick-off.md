@@ -23,4 +23,12 @@ Vandaag zaten wij weer in een meeting maar dit keer met de hoofd van het design 
 Vandaag was er weer een meeting ingepland met alle stagiares en nieuwe medewerkers om kennis te maken met het IOS team. Deze kon helaas niet doorgaan omdat de presentator ziek was.
 
 
-//Zei vertelden tijdens deze meeting wie zij zijn wat zij doen en hoe ze als team te werk gaan. Verder deed iedereen weer een voorstel rondje //om van elkaar beter af te weten wat iedereen binnen het bedrijf doet.
+## Back-end
+> 09-02-2024
+
+Vandaag is er weer een meeting ingepland met alle stagiaires en de nieuwe medewerker. Heinz, met wie wij de meeting hielden, was ziek en kon de meeting alleen via google meet bijwonen. Hij vertelde ons over waar hij vandaan kwam(Oostenrijk) en hoe hij na zijn studie hier terecht kwam 15 jaar geleden. Verder vertelde hij dat hij de back-end deed voor het web en voor de IOS en android. Ook vertelde hij dat hij met 4 man in een team zit waarvan 1 vanuit Portugal werkt.
+
+## Web development
+> 09-02-2024
+
+Ook hebben wij vandaag een onboarding meeting gehouden met Montaga van het web development team waar ik ook in zit. Ze vertelde dat ze 3 jaar geleden vanuit Spanje naar Nederland is gekomen en vanaf vorig jaar begonnen is hier bij Move. Verder deed ik, de andere stagiaires en de nieuwe medewerker weer een voorstel rondje waarna Montaga een presentatie gaf over wat zij doet en in welke project zij nu werkt. Verder heeft ze laten zien dat ze Jira gebruikt als een ticket systeem dat gekoppeld is met Github. Ook heeft ze de website laten zien waar ze aan gewerkt heeft de afgelopen paar sprints.

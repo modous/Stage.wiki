@@ -19,3 +19,8 @@ Vandaag hebben ik en Jaer weer een standup gedaan. Ik kon weer verder met de cur
 > 09-02-2024 
 
 Vandaag heb ik met Jaer weer een standup gedaan. We zijn vandaag samen door de opdracht heen gegaan waarbij ik tussendoor vragen kon stellen. Hij vertelde dat het om hem meer ging om kwaliteit van de code dan dat het snel en afgerafeld was. Dus is er geen specifieke deadline en kan ik hier dus vol mee aan de slag. Ook vertelde ik dat ik het projectboard wat verder uit ging breiden door te gaan pokeren en iedere taak elke fase van het DLC mee te geven.
+
+## Maandag 
+> 12-02-2024 
+
+Vandaag heb ik een standup in het engels gehouden met Montaga die hier nu een jaar bij Move werkt. Ze vroeg hoe het vrijdag ging en waar ik gebleven was. Ik vertelde dat ik het project heb klaargemaakt en de structuur van de pages heb klaargezet. Ook heb ik de documentatie up to date gehouden. Verder vertelde ik dat ik vandaag vooral bezig zou zijn met de schetsen van de componenten en dat ik erna zou kunnen beginnen aan de tickets in het projectboard.

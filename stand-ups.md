@@ -29,3 +29,8 @@ Vandaag heb ik een standup in het engels gehouden met Montaga die hier nu een ja
 > 13-02-2024 
 
 Ik heb vandaag weer een standup gehouden met Montaga. Dit keer iets anders dan voorheen. Ik heb mijn scherm gedeeld en toen het projectboard laten zien. Ik heb haar laten zien wat ik allemaal al heb gedaan en waar ik mee bezig was. Ook heb ik verteld wat ik vandaag zou gaan doen en hoe ik het project aan zou pakken. Ook vertelde Montaga dat ze in het begin ook moeite had met het begrijpen van hoe de app router structuur werkt maar dat ze het nu veel chiller vind dan andere manieren van werken.
+
+## Woensdag
+> 14-02-2024 
+
+Vandaag weer een kleine standup met Montaga gehouden. Ik heb kunnen vertellen waar ik aan gewerkt heb en waar ik moeite mee had. ik vroeg wat de juiste volgorde is van het afwerken van de tickets en had paar kleine inhoudelijke vragen over de requirements van de tickets. Die heeft ze duidelijk kunnen maken en kon toen verder met het maken van de todolistitem component.

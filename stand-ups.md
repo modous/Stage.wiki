@@ -34,3 +34,8 @@ Ik heb vandaag weer een standup gehouden met Montaga. Dit keer iets anders dan v
 > 14-02-2024 
 
 Vandaag weer een kleine standup met Montaga gehouden. Ik heb kunnen vertellen waar ik aan gewerkt heb en waar ik moeite mee had. ik vroeg wat de juiste volgorde is van het afwerken van de tickets en had paar kleine inhoudelijke vragen over de requirements van de tickets. Die heeft ze duidelijk kunnen maken en kon toen verder met het maken van de todolistitem component.
+
+## Donderdag
+> 15-02-2024 
+
+Vandaag heb ik in de ochtend weer een standup gedaan met Montaga. Ik heb mijn scherm gedeeld en het projectboard laten zien. Daarna heb ik uitgelegd aan welke tickets ik heb gewerkt, voor nu is dat het todoListItem component. Hiervoor zijn verschillende requirements waaraan het moet voldoen. Nadat ik uitgelegd heb wat ik ga doen vandaag vertelde Montaga dat als ik vragen had ik die via teams kon stellen en was de meeting voorbij. 

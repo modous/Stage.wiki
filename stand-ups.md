@@ -39,3 +39,13 @@ Vandaag weer een kleine standup met Montaga gehouden. Ik heb kunnen vertellen wa
 > 15-02-2024 
 
 Vandaag heb ik in de ochtend weer een standup gedaan met Montaga. Ik heb mijn scherm gedeeld en het projectboard laten zien. Daarna heb ik uitgelegd aan welke tickets ik heb gewerkt, voor nu is dat het todoListItem component. Hiervoor zijn verschillende requirements waaraan het moet voldoen. Nadat ik uitgelegd heb wat ik ga doen vandaag vertelde Montaga dat als ik vragen had ik die via teams kon stellen en was de meeting voorbij. 
+
+## Maandag
+> 19-02-2024 
+
+Vandaag weer in de ochtend een standup gehouden, dit keer weer met Jear mijn buddy. We zijn langs het projectboard gegaan en hebben gekeken waar ik mee bezig was en wat ik al allemaal heb gedaan. Ik liet weten dat ik bezig was met de TodoListItem component. Maar de styling bleek ook nog niet helemaal te kloppen als het Figma design. Dus ben hier toen eerst mee verder gegaan.
+
+## Dinsdag
+> 20-02-2024 
+
+Vandaag heb ik weer een standup gedaan met Jaer. Hij liet dit keer zijn scherm zien omdat hij feedback had op mijn code. Hij gaf wat kleine tips en tricks en vertelde over hoe ze binnen Move de benamingen van componenten en files vastzetten. Verder vond hij dat ik goed bezig was en kon zo lekker doorgaan waar ik gebleven was na het implementeren van zijn bevindingen.

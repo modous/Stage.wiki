@@ -49,3 +49,13 @@ Vandaag weer in de ochtend een standup gehouden, dit keer weer met Jear mijn bud
 > 20-02-2024 
 
 Vandaag heb ik weer een standup gedaan met Jaer. Hij liet dit keer zijn scherm zien omdat hij feedback had op mijn code. Hij gaf wat kleine tips en tricks en vertelde over hoe ze binnen Move de benamingen van componenten en files vastzetten. Verder vond hij dat ik goed bezig was en kon zo lekker doorgaan waar ik gebleven was na het implementeren van zijn bevindingen.
+
+## woensdag
+> 21-02-2024 
+
+Vandaag weer een standup gedaan met Jaer die liet weten dat ik verder kon gaan met de button component. De PR ligt klaar om nagekeken te worden voor de todolistcomponent. Maar het de grootste gedeelte hebben we al samen doorlopen.
+
+## Donderdag
+> 22-02-2024 
+
+Vandaag hebben we een korte standup gedaan omdat Jaer dit niet nodig vond. Wij hadden woensdag middag samen al een soort standup gedaan waar ik vertelde hoe het ging en waar ik aan werkte. Ik was bezig met de button component met wat issues waar ik mee aan de slag zou gaan. Hierna zou ik werken aan de input component.

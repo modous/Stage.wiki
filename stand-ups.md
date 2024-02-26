@@ -59,3 +59,8 @@ Vandaag weer een standup gedaan met Jaer die liet weten dat ik verder kon gaan m
 > 22-02-2024 
 
 Vandaag hebben we een korte standup gedaan omdat Jaer dit niet nodig vond. Wij hadden woensdag middag samen al een soort standup gedaan waar ik vertelde hoe het ging en waar ik aan werkte. Ik was bezig met de button component met wat issues waar ik mee aan de slag zou gaan. Hierna zou ik werken aan de input component.
+
+## Maandag
+> 26-02-2024 
+
+Vandaag heb ik samen met Jaer de feedback van de git pull request doorlopen. De styling was nog niet pixel perfect dus zou ik daar aan gaan werken. Verder kreeg ik ook feedback op waar ik me aanpassingen deed. Specifieke aanpassingen voor de button component zou in de juiste branch moeten gebeuren. Voor nu kon ik mijn aanpassingen behouden in de nieuwe branch: create-input-component.

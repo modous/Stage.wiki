@@ -64,3 +64,12 @@ Vandaag hebben we een korte standup gedaan omdat Jaer dit niet nodig vond. Wij h
 > 26-02-2024 
 
 Vandaag heb ik samen met Jaer de feedback van de git pull request doorlopen. De styling was nog niet pixel perfect dus zou ik daar aan gaan werken. Verder kreeg ik ook feedback op waar ik me aanpassingen deed. Specifieke aanpassingen voor de button component zou in de juiste branch moeten gebeuren. Voor nu kon ik mijn aanpassingen behouden in de nieuwe branch: create-input-component.
+
+## Maandag
+> 25-03-2024 
+
+Vandaag heb ik weer een standup gedaan met Jaer waar ik verteld heb dat de PR van mij goedgekeurd moest worden en ik verder kon werken aan een inline error message die ik zelf mocht bedenken. Ik liet weten dat ik van plan waas om een bericht boven het element achter te laten en de border kleur te veranderen wanneer ik een item probeer toe te voegen zonder een titel mee te geven. Ook werkte ik aan een bug waar als ik een item toevoegde zonder titel de item alsnog werd toegevoegd tot je de website herlaad.
+
+## Dinsdag
+> 26-03-2024 
+Vandaag was Jaer ziek en heb ik alleen een bericht via slack verstuurd dat ik klaar was met de opdracht en de PR gecheckt moest worden, en verder dat ik ging werken aan mijn portflow.

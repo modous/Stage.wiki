@@ -72,4 +72,10 @@ Vandaag heb ik weer een standup gedaan met Jaer waar ik verteld heb dat de PR va
 
 ## Dinsdag
 > 26-03-2024 
+
 Vandaag was Jaer ziek en heb ik alleen een bericht via slack verstuurd dat ik klaar was met de opdracht en de PR gecheckt moest worden, en verder dat ik ging werken aan mijn portflow.
+
+## Donderdag
+> 28-03-2024 
+
+Vandaag ben ik weer een standup gaan doen met Jaer waar ik hem verteld heb dat ik mijn assessment heb gehaald en de website live heb weten te krijgen op Vercel. Wel was er nog een probleem met Github dat ik niet van branch kon switchen omdat ik via Github zelf 2 componenten heb verwijderd die dubbel in het project stond maar niet te zien was in Visual studio code. Wij zijn dit toen samen gaan oplossen.

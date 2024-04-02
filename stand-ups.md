@@ -79,3 +79,8 @@ Vandaag was Jaer ziek en heb ik alleen een bericht via slack verstuurd dat ik kl
 > 28-03-2024 
 
 Vandaag ben ik weer een standup gaan doen met Jaer waar ik hem verteld heb dat ik mijn assessment heb gehaald en de website live heb weten te krijgen op Vercel. Wel was er nog een probleem met Github dat ik niet van branch kon switchen omdat ik via Github zelf 2 componenten heb verwijderd die dubbel in het project stond maar niet te zien was in Visual studio code. Wij zijn dit toen samen gaan oplossen.
+
+## Dinsdag
+> 02-04-2024 
+
+Vandaag hebben we weer een standup gehouden. Omdat we volgende week pas beginnen met het Sportcity project kon ik mijn tijd deze week nemen om te werken aan mijn portfolio die in express en nodeJS gemaakt moest worden. Ook moesten mijn 2 PR's nog nagekeken worden voor ik ze kon mergen met de main.

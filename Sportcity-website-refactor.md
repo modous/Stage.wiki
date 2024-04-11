@@ -5,11 +5,71 @@
 
 Ik ga de aankomende 2 maanden werken aan het refactoren van de Sportcity website. De website is eerst in javascript geschreven maar wij moeten dat gaan overzetten naar typescript. Ook moeten er testen geschreven worden wanneer nodig en moeten alle referenties worden aangepast. 
 
-Vandaag ben ik voor het eerst in het Sportcity kantoor in Holendrecht. 
+Tijdens mijn eerste werkdag op het kantoor van Sportcity hebben mijn collega en ik het project op mijn pc geïnstalleerd. Wij moesten het project clonen met een SSH key. Wij moesten hiervoor eerst een key aanmaken in de terminal en hem koppelen aan Github.
+
+<img width="929" alt="image" src="https://github.com/modous/Stage/assets/34092733/a3500bd4-82b8-4ad1-b9f8-8c2f4f3810da">
+
+Ook gebruiken wij Yarn in plaats van npm om het project te draaien en moesten hiervoor ook de juiste node versie instellen. Wij gebruikten hiervoor Fast Node Manager(fnm). En volgde deze readme om versie 18 te laten draaien: https://github.com/Schniz/fnm
+
+Je wilt niet dat elke keer wanneer je je visual studio code applicatie opnieuw opstart dat de versie terugspringt naar 20. Je kan hiervoor met deze code instellen dat hij standaard is ingesteld op 18:
+```
+fnm alias default 18
+```
+
+dit is hoe je het project lokaal start:
+```
+yarn dev
+```
+
+## Projectboard
+>11-04-2024
+
+Er is een projectboard gemaakt in Jira. Ik werk hier nu voor het eerst mee en dit is hoe het projectboard er uit ziet:
+
+![image](https://github.com/modous/Stage/assets/34092733/0f172a1b-6c5b-4d17-9bfa-a31a40ee63d7)
+
+Er zijn in totaal 8 kolommen waarvan vrijwel al mijn tickets in "READY FOR DEV 19" staan. De ticket waar ik aan ga werken staat in "IN DEV 3". Als een ticket af is en je een pull request hebt gedaan dan wordt de ticket naar "PEER REVIEW 1" gesleept.
+
+Dit is hoe een ticket er uit kan zien binnen het bedrijf:
+
+![image](https://github.com/modous/Stage/assets/34092733/1d36641d-d803-412f-aa82-3ac19b674835)
+
+De tickets voor het refactoren zijn alleen niet zo uitgebreid:
+
+![image](https://github.com/modous/Stage/assets/34092733/005bcbfc-25a0-40cd-b547-06f5d1c024e3)
+
+
 
 # Ontwerpen
 
 # Bouwen
+## Refactor LoadingIndicator
+> 11-04-2024
+
+Ik moest voor deze ticket de Loading indicator refactoren. Ik heb hiervoor eerst een folder aangemaakt in de features/shared/components folder en hierna 3 bestanden in gemaakt:
+
+<img width="222" alt="image" src="https://github.com/modous/Stage/assets/34092733/d6bc5820-686e-438d-91d4-1c300da2bb3b">
+
+Ook moesten alle referenties naar het component veranderd worden en dus op de juiste manier geïmporteerd worden. Ik moest ook default weg halen voor het component:
+
+```typescript
+export function LoadingIndicator() {
+  return (
+    <div className={styles.loader}>
+      <div className={classNames(styles.item, styles.first)} />
+      <div className={classNames(styles.item, styles.second)} />
+      <div className={classNames(styles.item, styles.third)} />
+    </div>
+  );
+}
+```
+
+En moest ik curly brackets gebruiken zodat deze component specifiek geïmporteerd wordt en je dus ook geen typfouten kan maken:
+
+```typescript
+import { LoadingIndicator } from 'features/shared/components/loading-indicator';
+```
+
 
 # Integreren
 <img width="953" alt="image" src="https://github.com/modous/Stage/assets/34092733/e053de49-f886-40a8-8d69-39779af2b04d">

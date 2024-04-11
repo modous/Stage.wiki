@@ -84,3 +84,10 @@ Vandaag ben ik weer een standup gaan doen met Jaer waar ik hem verteld heb dat i
 > 02-04-2024 
 
 Vandaag hebben we weer een standup gehouden. Omdat we volgende week pas beginnen met het Sportcity project kon ik mijn tijd deze week nemen om te werken aan mijn portfolio die in express en nodeJS gemaakt moest worden. Ook moesten mijn 2 PR's nog nagekeken worden voor ik ze kon mergen met de main.
+
+# Sportcity
+
+## Donderdag
+> 11-04-2024
+
+Vandaag heb ik een standup gehouden met het web team dat aan Sportcity werkt. Waarvan 2 personen vanuit Sportcity zelf komen en de rest uit onze organisatie(move). Hier deden we eerst even een voorstel rondje waarna we naar het projectboard keken en ieder vertelde waar die aan gewerkt had en waar hij nu aan ging werken. Ik vertelde zelf dat ik deze aankomende tijd bezig zou zijn met het refactoren van de website waarvan de tickets al klaarstonden en heeft de host 1 van de tickets voor mij naar de "IN DEV" sectie gesleept.

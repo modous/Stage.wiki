@@ -206,6 +206,11 @@ Nadat ik klaar was met de ticket heb ik mijn commits gepushed en heb ik een pull
 ## Pull request SC-1509: Refactor looping video
 > 11-04-2024
 
+Ik heb 2 commits gemaakt waar ik in de eerste commit de nieuwe component heb aangemaakt en alle imports heb gefixt. En in de 2e commit heb ik de oude files verwijderd die dus niet meer gebruikt worden. Ik heb toen gepushed en weer een PR gedaan naar de release/accepance branch. Ook heb ik weer de ticket nummer in de titel gestopt en heb ik een link naar de ticket in de beschrijving gezet. Ook heb ik een bericht voor Jaer achtergelaten omdat hij nog naar de link in het onderdeel wou kijken/fixen.
+
+Zo ziet de PR er uit: 
+
+<img width="1344" alt="image" src="https://github.com/modous/Stage/assets/34092733/84bb4386-5bc0-4cd7-96eb-40476b2f7c07">
 
 
 

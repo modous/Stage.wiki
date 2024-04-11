@@ -71,6 +71,38 @@ import { LoadingIndicator } from 'features/shared/components/loading-indicator';
 ```
 
 
+Voor de load indicator van een sectie had ik wel een probleem. Er zat isSmall in de section die ik importeer uit de nieuwe sectie bestand:
+
+```typescript
+export function LoadingIndicatorSection() {
+    return (
+      <Section isSmall>
+              <LoadingIndicator />
+      </Section>
+    );
+  }
+```
+
+Alleen zat er geen isSmall prop in de nieuwe sectie die was aangemaakt dus moesten we kijken of deze er anders uit zag in de browser zonder de isSmall. Deze miste inderdaad nog wat styling. Mijn begeleider loste dit zo op:
+
+```typescript
+export function LoadingIndicatorSection() {
+  return (
+    <Section>
+      <Layout.Container>
+        <Layout.Row>
+          <Layout.Col>
+            <LoadingIndicator />
+          </Layout.Col>
+        </Layout.Row>
+      </Layout.Container>
+    </Section>
+  );
+}
+```
+
+Door er deze layout om heen te doen kreeg de loading indicator wel de juiste padding/margins die hij nodig had.
+
 # Integreren
 
 ## Pull request SC-1507: Refactor loading indicator

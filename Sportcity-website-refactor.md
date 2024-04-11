@@ -72,7 +72,15 @@ import { LoadingIndicator } from 'features/shared/components/loading-indicator';
 
 
 # Integreren
+
+## Pull request SC-1507: Refactor loading indicator
+> 11-04-2024
+
+Nadat ik klaar was met de ticket heb ik mijn commits gepushed en heb ik een pull request gedaan naar de branch "release/acceptance". Dit omdat hij hier eerst nog moet worden nagecheckt door verschillende testers en designers voor hij naar de main mag(de live website). In mijn PR heb ik de ticket nummer als titel en een link naar de ticket in de beschrijving:
+
 <img width="953" alt="image" src="https://github.com/modous/Stage/assets/34092733/e053de49-f886-40a8-8d69-39779af2b04d">
+
+
 
 # Testen
 

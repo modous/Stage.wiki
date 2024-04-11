@@ -103,6 +103,97 @@ export function LoadingIndicatorSection() {
 
 Door er deze layout om heen te doen kreeg de loading indicator wel de juiste padding/margins die hij nodig had.
 
+## Refactor looping video
+> 11-04-2024
+
+Ik heb gewerkt aan het refactoren van de looping video component. Ik moest hiervoor weer een nieuwe map aanmaken en daar 3 bestanden in aanmaken. 
+
+Dit is de javascript bestand die ik moest refactoren:
+
+```typescript
+import React from 'react';
+import styles from './index.module.scss';
+import PropTypes from 'prop-types';
+import Button from 'components/button';
+import LinkResolver from 'components/link-resolver';
+import { FontColor, H1 } from 'src/features/shared/components/typography';
+
+export default function LoopingVideo({ title, linkLabel, link, video }) {
+  return (
+    <div className={styles.wrapper}>
+      <video className={styles.video} autoPlay muted loop>
+        <source src={video.src} type="video/mp4" />
+      </video>
+      <div className={styles.content}>
+        {title && (
+          <div className={styles.title}>
+            <H1 color={FontColor.Neutral06}>{title}</H1>
+          </div>
+        )}
+        {link.href && linkLabel && (
+          <Button {...link} label={linkLabel} component={LinkResolver} />
+        )}
+      </div>
+    </div>
+  );
+}
+
+LoopingVideo.propTypes = {
+  title: PropTypes.string,
+  linkLabel: PropTypes.string,
+  link: PropTypes.object,
+  video: PropTypes.shape({
+    src: PropTypes.string,
+    alt: PropTypes.string,
+  }),
+};
+
+```
+
+Ik ben eerst begonnen met het maken van de 2 interfaces:
+
+```typescript
+interface IVideo {
+  src: string;
+  alt: string;
+}
+
+interface ILoopingVideoProps {
+  title?: string;
+  linkLabel?: string;
+  link: Record<string, string>;
+  video?: IVideo;
+}
+```
+Ik had eerst 'any' als type gedefinieerd voor de 'link' prop, wat eigenlijk het hele doel van TypeScript ondermijnt. Mijn buddy had de "Record<string, string>" als oplossing.
+
+Hierna ben ik de default uit de export gaan halen en heb ik de interface toegevoegd aan de props. Ook heb ik de linkLabel toegevoegd als child in plaats van een label prop:
+
+```typescript
+export function LoopingVideo({
+  title,
+  linkLabel,
+  link,
+  video,
+}: ILoopingVideoProps) {
+  return (
+    <div className={styles.wrapper}>
+      <video className={styles.video} autoPlay muted loop>
+        <source src={video?.src} type="video/mp4" />
+      </video>
+      <div className={styles.content}>
+        {title && (
+          <div className={styles.title}>
+            <H1 color={FontColor.Neutral06}>{title}</H1>
+          </div>
+        )}
+        {link && linkLabel && <Button {...link}> {linkLabel}</Button>}
+      </div>
+    </div>
+  );
+}
+```
+
 # Integreren
 
 ## Pull request SC-1507: Refactor loading indicator
@@ -111,6 +202,12 @@ Door er deze layout om heen te doen kreeg de loading indicator wel de juiste pad
 Nadat ik klaar was met de ticket heb ik mijn commits gepushed en heb ik een pull request gedaan naar de branch "release/acceptance". Dit omdat hij hier eerst nog moet worden nagecheckt door verschillende testers en designers voor hij naar de main mag(de live website). In mijn PR heb ik de ticket nummer als titel en een link naar de ticket in de beschrijving:
 
 <img width="953" alt="image" src="https://github.com/modous/Stage/assets/34092733/e053de49-f886-40a8-8d69-39779af2b04d">
+
+## Pull request SC-1509: Refactor looping video
+> 11-04-2024
+
+
+
 
 
 

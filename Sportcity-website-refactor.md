@@ -215,6 +215,8 @@ Zo ziet de PR er uit:
 ## Pull request SC-1590: Refactor card info
 > 12-04-2024
 
+<img width="1310" alt="image" src="https://github.com/modous/Stage/assets/34092733/225ab3fe-a534-4b9f-80ec-ccc471a913ac">
+
 Vandaag heb ik gewerkt aan de card info. Deze component bevind zich in de confirmation details sectie van Contentful die gebruikt wordt in de payment confirmed/failed pagina. Nadat ik deze component gerefactored had heb ik deze gepushed naar github en kreeg ik automatisch deze checks:
 
 <img width="937" alt="image" src="https://github.com/modous/Stage/assets/34092733/b7c96c77-6c63-4b0f-b499-1f3260f50a7d">

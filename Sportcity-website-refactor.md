@@ -212,8 +212,18 @@ Zo ziet de PR er uit:
 
 <img width="1344" alt="image" src="https://github.com/modous/Stage/assets/34092733/84bb4386-5bc0-4cd7-96eb-40476b2f7c07">
 
+## Pull request SC-1590: Refactor card info
+> 12-04-2024
 
+Vandaag heb ik gewerkt aan de card info. Deze component bevind zich in de confirmation details sectie van Contentful die gebruikt wordt in de payment confirmed/failed pagina. Nadat ik deze component gerefactored had heb ik deze gepushed naar github en kreeg ik automatisch deze checks:
 
+<img width="937" alt="image" src="https://github.com/modous/Stage/assets/34092733/b7c96c77-6c63-4b0f-b499-1f3260f50a7d">
+
+Hij runt dus alle unit tests en checkt of er iets mis is maar ook maakt hij een live omgeving in Vercel. Hiermee kan de QA de component testen en zien of er iets mis mee is.
+
+Ik zorg ervoor dat ik de ticket aanpas met notities voor de QA zodat hij ook gelijk weet waar hij naar moet kijken en dit proces dus soepel verloopt:
+
+<img width="1266" alt="image" src="https://github.com/modous/Stage/assets/34092733/03d18df8-06de-4016-aabf-750bee2470ba">
 
 
 # Testen

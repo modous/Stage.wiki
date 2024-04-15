@@ -237,7 +237,6 @@ Ik had nog feedback gekregen op de refactor card info en heb dit gefixt. Het gin
 <img width="1190" alt="image" src="https://github.com/modous/Stage/assets/34092733/acc2dd7f-0932-4b33-a016-39d9fa0ecc2c">
 
 
-<img width="1287" alt="image" src="https://github.com/modous/Stage/assets/34092733/2184ba52-5bd7-4f86-9dcf-cc54de718e68">
 
 # Testen
 

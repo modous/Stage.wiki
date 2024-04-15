@@ -194,6 +194,54 @@ export function LoopingVideo({
 }
 ```
 
+
+## Refactor navigation list
+> 15-04-2024
+
+Vandaag heb ik gewerkt aan het refactoren van de navigatie lijst in de header. Ik heb weer eerst een interface gemaakt met items die vanuit een andere interface worden geïmporteerd. Als de prop items geef de type array mee omdat dit een lijst is:
+
+```typescript
+
+interface INavigationListProps {
+  items?: IMenuItem[];
+  isHorizontal?: boolean;
+}
+
+export function NavigationList({
+  items = [],
+  isHorizontal,
+}: INavigationListProps) {
+  return (
+    <ul
+      className={classNames(styles.list, { [styles.horizontal]: isHorizontal })}
+    >
+      {theme.login && (
+        <li className={classNames([styles.item, styles.login])}>
+          <LoginLink />
+        </li>
+      )}
+      {items &&
+        items.map((item) => (
+          <li key={item.link?.label} className={styles.item}>
+            <Link href={item.link?.href || `/${item.link?.slug}`}>
+              {item.link?.label}
+            </Link>
+          </li>
+        ))}
+    </ul>
+  );
+}
+```
+
+Hier zie je dat ik "link" optioneel heb gemaakt omdat niet elke item een link heeft. Dus hier staat het volgende: als item link heeft return label en anders undefined:
+
+```typescript
+ <li key={item.link?.label} className={styles.item}>
+            <Link href={item.link?.href || `/${item.link?.slug}`}>
+              {item.link?.label}
+            </Link>
+```
+
 # Integreren
 
 ## Pull request SC-1507: Refactor loading indicator

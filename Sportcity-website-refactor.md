@@ -242,6 +242,55 @@ Hier zie je dat ik "link" optioneel heb gemaakt omdat niet elke item een link he
             </Link>
 ```
 
+## Refactor navigation list secondary
+>15-04-2024
+
+Ik heb de 2e navigatie lijst gerefactored en die was iets ingewikkelder dan de eerste navigatie lijst. Het gaat om deze lijst:
+
+<img width="485" alt="image" src="https://github.com/modous/Stage/assets/34092733/0c65f18d-6095-4130-9ff7-dcf66eabf15f">
+
+Voor de interface heb ik weer gebruik gemaakt van de IMenuItem array:
+
+```typescript
+interface NavigationListSecondaryProps {
+  items?: IMenuItem[];
+}
+
+export function NavigationListSecondary({
+  items = [],
+}: NavigationListSecondaryProps) {
+  return (
+```
+
+ik moest echter voor de href een const aanmaken en checken of er een href is. Als deze er niet is dan return hij null(niks) in plaats van undefined. Dit was de error die ik hier dus tegenkwam. Hij zou wel gewoon compilen zonder dit toe te passen maar als er een geval was waar in contentfull geen link is toegevoegd dan zou je op een undefined pagina komen maar nu doet hij dus niks wanneer je op een item klikt die geen link heeft:
+
+```typescript
+ return (
+    <ul>
+      {items.map((item) => {
+        const href = item.link?.href;
+
+        if (!href) {
+          return null;
+        }
+
+        return (
+          <li key={item.link?.label} className={styles.item}>
+            <Link
+              href={href}
+              isHtmlTag={href.startsWith('/funnel')}
+              className={styles.link}
+            >
+              {item.link?.label}
+            </Link>
+          </li>
+        );
+      })}
+    </ul>
+```
+
+
+
 # Integreren
 
 ## Pull request SC-1507: Refactor loading indicator

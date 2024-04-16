@@ -23,12 +23,3 @@ Hierna konden wij de kladblaadje invullen en op "continue", "stop", "start" en "
 ## Actions
 <img width="501" alt="image" src="https://github.com/modous/Stage/assets/34092733/5949dc38-2e2c-4729-9371-f863d6a932e6">
 
-
-
-
-
-
-
-
-
-en wij krijgen allemaal 7 minuten de tijd om die in te vullen bij 

@@ -1,7 +1,7 @@
 # Web team retrospective
 >16-04-2024
 
-Vandaag was er een web retrospect ingepland en die zag er zo uit:
+Elke 2 weken is er een web retrospect ingepland en die zag er vandaag zo uit:
 
 <img width="1437" alt="image" src="https://github.com/modous/Stage/assets/34092733/5b14b95b-1531-450e-a698-52ca7e5eadc1">
 

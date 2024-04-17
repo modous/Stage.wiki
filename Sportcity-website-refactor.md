@@ -337,4 +337,16 @@ Ik had nog feedback gekregen op de refactor card info en heb dit gefixt. Het gin
 
 # Testen
 
+## Yarn Unit tests
+>17-04-2024
+
+Ik gebruik "yarn test" om te checken of hij alle tests doorstaat. Voor het project Sportcity zijn er in totaal 527 unit tests aangemaakt. Voor ik een PR aanmaak test ik de code en kijk ik of alles goed gaat. Hier een voorbeeld van hoe de uitslag van de unit tests er uit zien:
+
+<img width="1269" alt="image" src="https://github.com/modous/Stage/assets/34092733/9d987e07-4b17-4b10-bc60-bb1857b7ae4e">
+
+Verde check ik of het component waar ik aan gewerkt heb het nog steeds doet op de lokale omgeving. Als ik geen problemen ondervind stuur ik de ticket door naar de "peer review" kolom. Als de code is nagecheckt en het klopt wordt deze verder gesleept naar de "ready for QA" afdeling(Quality assurance). Voor dit project is dat Mark die checkt of alles visueel klopt op verschillende devices browsers en ook of er geen padding veranderingen zijn vergeleken met de live versie: 
+
+<img width="1158" alt="image" src="https://github.com/modous/Stage/assets/34092733/9b5efe71-fb79-4fc7-abae-bf7d4fe19fb9">
+
+
 

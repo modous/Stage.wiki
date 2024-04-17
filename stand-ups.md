@@ -91,3 +91,8 @@ Vandaag hebben we weer een standup gehouden. Omdat we volgende week pas beginnen
 > 11-04-2024
 
 Vandaag heb ik een standup gehouden met het web team dat aan Sportcity werkt. Waarvan 2 personen vanuit Sportcity zelf komen en de rest uit onze organisatie(move). Hier deden we eerst even een voorstel rondje waarna we naar het projectboard keken en ieder vertelde waar die aan gewerkt had en waar hij nu aan ging werken. Ik vertelde zelf dat ik deze aankomende tijd bezig zou zijn met het refactoren van de website waarvan de tickets al klaarstonden en heeft de host 1 van de tickets voor mij naar de "IN DEV" sectie gesleept.
+
+## Woensdag
+> 17-04-2024
+
+Wij doen elke dag nog steeds een standup behalve wanneer er een retrospect op dinsdag is ingepland dan doen we dat in plaats van een standup. Vandaag ging ieder weer langs de tickets in het projectboard op Jira en vertelde ik aan welke tickets ik heb gewerkt en dat ik alle overige refactor tickets van de backlog naar de "ready voor dev" heb verplaatst. Waarna ik vertelde dat ik aan de laatste paar refactor tickets zou gaan werken.

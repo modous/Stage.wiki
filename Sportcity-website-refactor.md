@@ -415,7 +415,7 @@ describe('RadioButton', () => {
     render(
       <RadioButton onChange={jest.fn()} value="" name="" id="" {...overrides}>
         {overrides.children || ''}
-      </RadioButton>,
+      </RadioButton>
     );
 
   it('renders children', () => {

@@ -344,9 +344,65 @@ Ik gebruik "yarn test" om te checken of hij alle tests doorstaat. Voor het proje
 
 <img width="1269" alt="image" src="https://github.com/modous/Stage/assets/34092733/9d987e07-4b17-4b10-bc60-bb1857b7ae4e">
 
-Verde check ik of het component waar ik aan gewerkt heb het nog steeds doet op de lokale omgeving. Als ik geen problemen ondervind stuur ik de ticket door naar de "peer review" kolom. Als de code is nagecheckt en het klopt wordt deze verder gesleept naar de "ready for QA" afdeling(Quality assurance). Voor dit project is dat Mark die checkt of alles visueel klopt op verschillende devices browsers en ook of er geen padding veranderingen zijn vergeleken met de live versie: 
+Verder check ik of het component waar ik aan gewerkt heb het nog steeds doet op de lokale omgeving. Als ik geen problemen ondervind stuur ik de ticket door naar de "peer review" kolom. Als de code is nagecheckt en het klopt wordt deze verder gesleept naar de "ready for QA" afdeling(Quality assurance). Voor dit project is dat Mark die checkt of alles visueel klopt op verschillende devices browsers en ook of er geen padding veranderingen zijn vergeleken met de live versie: 
 
 <img width="1158" alt="image" src="https://github.com/modous/Stage/assets/34092733/9b5efe71-fb79-4fc7-abae-bf7d4fe19fb9">
+
+## Radio button unit test
+>18-04-2024
+
+Ik heb vandaag na het refactoren van de radio button ook een unit test ervoor aangemaakt. Ik heb hiervoor een RadioButton.spec.tsx bestand aangemaakt:
+
+<img width="286" alt="image" src="https://github.com/modous/Stage/assets/34092733/c5dd0d73-e10c-4d87-be89-18a347e756c0">
+
+Daarna ben ik de test gaan schrijven hier voor maakte ik een nieuwe functie "renderComponent" die de radioButton rendered en de properties van de IRadioButtonProps "override" dit zorgt ervoor dat ik alle values van de properties kan herschrijven in de tests:
+
+```typescript
+describe('RadioButton', () => {
+  const renderComponent = (overrides: Partial<IRadioButtonProps> = {}) =>
+    render(
+      <RadioButton onChange={jest.fn()} value="" name="" id="" {...overrides}>
+        {overrides.children || ''}
+      </RadioButton>,
+    );
+```
+
+Daarna ben ik de tests 1 voor 1 in comments op gaan schrijven:
+
+```typescript
+it('renders children', () => {
+    const { getByText } = renderComponent({ children: 'Check-this' });
+
+    expect(getByText('Check-this')).toBeInTheDocument();
+  });
+```
+
+in de it"" beschrijf ik wat de test doet. In de renderComponent geef ik de waarde 'Check-this' mee als child aan de RadioButton. En in de expect definieer ik wat de uitkomst moet zijn van de child. In dit geval dus 'Check-this'
+
+Ik kan ook testen of een specifieke attribuut de juiste waarde meegeeft op deze manier:
+
+```typescript
+ expect(getByRole('radio')).toHaveAttribute('name', 'test-name');
+```
+
+En als laatst is dit hoe ik check of de onChange werkt:
+
+```typescript
+it('handles onChange', async () => {
+    const onChangeMock = jest.fn();
+    const { getByText } = renderComponent({
+      children: 'check-this',
+      name: 'radioButton',
+      onChange: onChangeMock,
+    });
+
+    await userEvent.click(getByText('check-this'));
+
+    expect(onChangeMock).toHaveBeenCalledTimes(1);
+```
+
+Ik maak eerst een neppe onChange property en geef die mee in het renderComponent. Hierna maak ik een click userEvent die ik importeer uit de testing library die ervoor zorgt dat er op de children text wordt geklikt van het RadioButton component. In de expect pak ik de value van onChange(dus onChangeMock) en kijk of hij 1 keer gecalled is. Als hij hier gecalled is betekend dit dat de onChange werkt.
+
 
 
 

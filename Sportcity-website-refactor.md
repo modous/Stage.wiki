@@ -403,6 +403,69 @@ it('handles onChange', async () => {
 
 Ik maak eerst een neppe onChange property en geef die mee in het renderComponent. Hierna maak ik een click userEvent die ik importeer uit de testing library die ervoor zorgt dat er op de children text wordt geklikt van het RadioButton component. In de expect pak ik de value van onChange(dus onChangeMock) en kijk of hij 1 keer gecalled is. Als hij hier gecalled is betekend dit dat de onChange werkt.
 
+Hier de gehele RadioButton text:
+
+```typescript
+import { render } from '@testing-library/react';
+import { IRadioButtonProps, RadioButton } from './RadioButton';
+import userEvent from '@testing-library/user-event';
+
+describe('RadioButton', () => {
+  const renderComponent = (overrides: Partial<IRadioButtonProps> = {}) =>
+    render(
+      <RadioButton onChange={jest.fn()} value="" name="" id="" {...overrides}>
+        {overrides.children || ''}
+      </RadioButton>,
+    );
+
+  it('renders children', () => {
+    const { getByText } = renderComponent({ children: 'Check-this' });
+
+    expect(getByText('Check-this')).toBeInTheDocument();
+  });
+
+  it('sets name on the input', () => {
+    const { getByRole } = renderComponent({ name: 'test-name' });
+
+    expect(getByRole('radio')).toHaveAttribute('name', 'test-name');
+  });
+
+  it('sets the id on the input if passed', () => {
+    const { getByRole } = renderComponent({ id: 'test-id' });
+
+    expect(getByRole('radio')).toHaveAttribute('id', 'test-id');
+  });
+
+  it('is unchecked by default', () => {
+    const { getByRole } = renderComponent();
+
+    expect(getByRole('radio')).not.toHaveAttribute('checked');
+  });
+
+  it('sets value checked if isChecked is passed as true', () => {
+    const { getByRole } = renderComponent({ checked: true });
+
+    expect(getByRole('radio')).toHaveAttribute('checked');
+  });
+
+  it('handles onChange', async () => {
+    const onChangeMock = jest.fn();
+    const { getByText } = renderComponent({
+      children: 'check-this',
+      name: 'radioButton',
+      onChange: onChangeMock,
+    });
+
+    await userEvent.click(getByText('check-this'));
+
+    expect(onChangeMock).toHaveBeenCalledTimes(1);
+  });
+});
+```
+
+Hier de uitkomst van alle tests van sportcity inclusief mijn test:
+
+<img width="1057" alt="image" src="https://github.com/modous/Stage/assets/34092733/e298c068-dc18-4c9b-902d-71fc979863e1">
 
 
 

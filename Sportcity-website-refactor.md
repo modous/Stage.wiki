@@ -57,7 +57,7 @@ Ik heb geprobeerd zoveel mogelijk code op te schrijven in de breakdown schets om
 
 Hiernaast heb ik ook een breakdown schets geprobeerd te maken van het design op kleine scherm:
 
-![image](https://github.com/modous/Stage/assets/34092733/bfca8c4c-37ca-43bc-8a24-4e0174ca4478)
+![image](https://github.com/modous/Stage/assets/34092733/65b536ab-4fc0-4d4d-b5b6-6522cfb83243)
 
 Hier zie je ook al een beetje wat ik wil doen. Zo zie je dat ik de GroupLessonsModal een position absolute geef zodat ik dit component over de andere 2 divjes heen krijg.
 

@@ -21,27 +21,34 @@ Bijvoorbeeld:
     </main>
 ```
 
-## CSS Custom properties
-We willen ons zelf binnen CSS zo min mogelijk herhalen. Daarom gebruik ik custom properties voor onder meer: Kleur, Eenheden en schaduw. De custom properties schrijf ik als volgt:
+## SCSS Variables
+We willen ons zelf binnen CSS zo min mogelijk herhalen. Daarom wordt in het bedrijf gebruik gemaakt van SCSS Variables. Dit is in principe hetzelfde als custom properties maar wordt het anders geschreven:
 
---unit-default: waarde;
+```scss
+$color-primary: #f4b52c;
+$color-secondary: #f4b52c;
+$color-tertiary: #FBECB7;
+$color-quaternary: #fbecb7;
+```
 
-```css
-:root {
-  --primary-color: #171717;
-  --tertiary-color: #737373;
-  --secondary-color: #eeeeee;
-  --background-color: #ebebeb;
-  --text-color: #343a40;
-  --border-radius: 0.25rem;
-  --box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-  --border-color: rgba(128, 128, 128, 0.1);
-  --transition-duration: 0.3s;
-  --font-weight: 700;
-  --title-font-size: 40px;
-  --font-size: 14px;
-  --line-height: 48px;
-}
+file name: _spacing.scss 
+
+```scss
+$space-xxxl: 12.8rem;
+$space-xxl: 6.4rem;
+$space-xl: 4.8rem;
+$space-l: 3.2rem;
+$space-m: 2.4rem;
+$space-s: 1.6rem;
+$space-xs: 0.8rem;
+$space-xxs: 0.4rem;
+
+$space-vertical: (
+  xs: $space-l,
+  sm: $space-xl,
+  md: $space-xxl,
+  lg: $space-xxxl
+)
 ```
 
 ## CSS names
@@ -117,13 +124,13 @@ const handleTodoChange = async (id: number, state: ITodoItem) => {}
 ```
 
 ## Component names
-Ik schrijf mijn component names in PascalCasing en de mappen waar de files in heten gebruik ik kebab case:
+De component file namen worden geschreven in PascalCase en de folder names worden geschreven in kebab-case.
 
-<img width="206" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/fde32e2c-d521-491d-b5da-57b0bccfa81c">
+<img width="249" alt="image" src="https://github.com/modous/Stage/assets/34092733/2d7df4bd-db90-43a6-a700-888c7874caae">
 
 
 ## Dependencies
-Als een dependency niet gebruikt wordt dan wordt deze verwijderd uit je package.json file:
+Als een dependency niet gebruikt wordt dan wordt deze verwijderd uit de package.json file:
 
 ```json
   "dependencies": {
@@ -142,7 +149,7 @@ Als een dependency niet gebruikt wordt dan wordt deze verwijderd uit je package.
 ```
 
 ## Commits
-Bij elke commit schrijven we of het een feat of fix is. Met daarbij de aanpassingen die je hebt verricht:
+Bij elke commit schrijven we een toepasselijke semantische commit message zoals feat of fix. Met daarbij de aanpassingen die je hebt verricht:
 
 <img width="228" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/9fbeaf9e-7a4b-49f7-b94c-f68a26100e13">
 
@@ -157,24 +164,12 @@ Als een ticket af is dan doe je een pull request en stuur je deze naar je buddy 
 
 De Figma design moet pixel perfect nagebouwd worden. De afmetingen worden dus van Figma geïmplementeerd in het project.
 
-https://www.figma.com/file/Z6Pumwj3bwiIMQkYsdCAzm/Code-challenge-Mohammed?type=design&node-id=0-223&mode=design&t=Wc5R7nb4BpH6uq7t-0
+<img width="1398" alt="image" src="https://github.com/modous/Stage/assets/34092733/a69dac86-effd-4caa-8867-8c4b5c632d8d">
+
 
 ## Responsive
 
-De applicatie moet responsive zijn en op elk device gebruikt kunnen worden. Voor de todo app center ik alles op het scherm. Als het scherm kleiner wordt dan zal de input field meebewegen en op gegeven moment smaller worden. Dit doe ik met flex: 1(flex grow). Hij kijkt op basis van hoeveel ruimte hij heeft op het scherm hoeveel hij groeit.
-
-Laptop:
-
-<img width="1193" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/a781b7ba-ab22-4ec2-9e03-454413560d0c">
-
-Telefoon:
-
-<img width="525" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/f42191f1-1353-494b-b0ec-3b09b9c71cb3">
-
-Kleiner scherm:
-
-<img width="299" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/35ee9ba8-abc7-4127-8ff7-93ad9f7ffa93">
-
+Voor de Sportcity webpagina moet alles responsive zijn en op elk device gebruikt kunnen worden. Zo zijn er altijd verschillende Figma designs voor elke afmeting en wordt in de code gebruik gemaakt van een variabele scss file waar alle afmetingen gedefinieerd zijn. Deze afmetingen gebruiken wij zodat we in de code voor elke afmeting andere css toepassen zodat alles er netjes volgens het design uit ziet op elk mogelijke device.
 
 
 ## Types
@@ -188,10 +183,4 @@ De type van bijvoorbeeld een argument moet specifiek zijn. Je maag geen "any" al
 
 ## Progressive enhancement 
 
-De applicate is te gebruiken als de CSS uit staat. Ook ziet de applicatie er hetzelfde uit op elke device omdat ik een CSS reset file heb toegevoegd die alle standaard styling van verschillende browsers uitzet.
-
-<img width="814" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/bf796790-6d7e-4d67-bfec-3a6b90334d5f">
-
-
-Als javascript uitstaat krijg je een infinite load state omdat deze hele applicatie draait op een API die door javascript getoond wordt.
-Wel is de applicatie volledig te bedienen zonder muis en kan je er gerust doorheen tabben.
+De Sportcity webpage is te gebruiken als de JS of CSS uit staat. Wel werkt de lid worden pagina niet zonder JS. 

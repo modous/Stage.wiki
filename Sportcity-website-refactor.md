@@ -42,6 +42,27 @@ De tickets voor het refactoren zijn alleen niet zo uitgebreid:
 
 # Ontwerpen
 
+Ik kreeg bij het uitwerken van de tickets een Figma bestand mee. Ik moest op basis van dit bestand mijn ticket uitwerken en het pixel perfect namaken. Dit is hoe de bestanden er uit zien:
+
+![image](https://github.com/modous/Stage/assets/34092733/583ef35c-8bfe-4184-b1af-b21b3dd6ec7b)
+
+Ik ben voor mijn ticket een breakdown schets gaan maken op de uitwerking die ik kreeg in Figma:
+
+![image](https://github.com/modous/Stage/assets/34092733/8ba66c4c-9b45-43d8-af20-b49d5f0aa7ce)
+
+Ik heb geprobeerd zoveel mogelijk code op te schrijven in de breakdown schets om het makkelijker voor mezelf te maken. Zo zie je ook heel duidelijk dat er 2 divjes zijn in een section. En dat er een groupLessonsModal component zit in de eerste div. Verder maak ik de 2 divjes beide 50% width door flex 1 te zetten in beide divjes. Ik geef de groupLessonsModal een position relative met top en left 0 zodat hij op de standaard positie staat(linksboven). Waarna ik in de div waar hij in zit justify content: center en align items: center doe.
+
+Hiernaast heb ik ook een breakdown schets geprobeerd te maken van het design op kleine scherm:
+
+![image](https://github.com/modous/Stage/assets/34092733/bfca8c4c-37ca-43bc-8a24-4e0174ca4478)
+
+Hier zie je ook al een beetje wat ik wil doen. Zo zie je dat ik de GroupLessonsModal een position absolute geef zodat ik dit component over de andere 2 divjes heen krijg.
+
+Hier een link naar het Figma bestand: https://www.figma.com/file/JPdOXIpbiGVTHPD7Wh8nKY/Sportcity?type=design&node-id=0%3A1&mode=design&t=TzRQAOO2jPrT4Zt8-1
+
+
+
+
 # Bouwen
 ## Refactor LoadingIndicator
 > 11-04-2024

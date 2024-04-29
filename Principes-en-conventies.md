@@ -7,11 +7,11 @@ Om het inspringen van HTML zo netjes mogelijk maken, gebruiken we de extentie Pr
 
 
 ## Semantic HTML
-In HTML schrijven we in semantische html om zo de toegankelijkheid. Zo vermijden het gebruik van <div> en weten screen readers wat ze moeten voorlezen.
+In onze JSX schrijven we semantische HTML. Zo vermijden we het gebruik van <div> en weten screen readers wat ze moeten voorlezen dit is natuurlijk voor de toegankelijkheid van de website optimaal.
 
 Bijvoorbeeld:
 
-```HTML 
+```jsx
 <main className={styles.main}>
       <section className={styles.todoSection}>
         <h1 className={styles.title}>Todo list</h1>
@@ -93,7 +93,7 @@ type IAddTodoItemData = Pick<ITodoItem, "title" | "completed">;
 
 ## Progressive enhancement
 Ik probeer zoveel mogelijk functionaliteit te bouwen in HTML en CSS om de applicatie zo Progressive enhanced mogelijk te maken. 
-
+De Sportcity webpage is te gebruiken als de JS of CSS uit staat. Wel werkt de lid worden pagina niet zonder JS. 
 
 
 ```CSS
@@ -181,6 +181,3 @@ De type van bijvoorbeeld een argument moet specifiek zijn. Je maag geen "any" al
   onDeleteTodo: (id: number) => void;
 ```
 
-## Progressive enhancement 
-
-De Sportcity webpage is te gebruiken als de JS of CSS uit staat. Wel werkt de lid worden pagina niet zonder JS. 

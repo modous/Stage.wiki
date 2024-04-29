@@ -289,6 +289,74 @@ ik moest echter voor de href een const aanmaken en checken of er een href is. Al
     </ul>
 ```
 
+## Feature group class schedule
+>29-04-2024
+
+Ik heb vandaag een ticket op mijn naam gekregen waar ik de oude groepsles rooster pagina moest aanpassen naar een nieuwe versie. Dit is hoe de ticket er uit zag:
+
+<img width="1271" alt="image" src="https://github.com/modous/Stage/assets/34092733/2a6b6654-aaed-4089-ab19-1e4ef2ff30de">
+
+Met daarin ook de link naar de Figma images:
+
+<img width="800" alt="image" src="https://github.com/modous/Stage/assets/34092733/ca42e93c-67a1-4b98-8018-fcc0d77998e2">
+
+Ik ben begonnen met het aanmaken van een CSS file en heb hem erna geïmporteerd. Waarna ik als eerst de layout van de HTMl heb weten te fixen, die ziet er zo uit:
+
+<img width="702" alt="image" src="https://github.com/modous/Stage/assets/34092733/c9b1afb6-b017-4591-b5aa-3ccef498ede9">
+
+Je ziet hier goed de wijzigingen die ik heb aangebracht. Ik heb hier de oude background component verwijderd en heb er een div van gemaakt. Ook heb ik een section om deze 2 secties heen gezet en maak ik gebruik van classnames om meerdere styles op 1 sectie te zetten.
+
+Na het aanmaken van de HTML structuur ben ik de CSS gaan maken. Ik ben eerst een variabelen CSS file gaan importeren zodat ik toegang kreeg tot alle scherm size variabelen. Hierna ben ik de juiste styling gaan meegeven voor de juiste schermbreedte:
+
+```scss
+@import '~theme/variables';
+
+.container {
+  display: flex;
+  height: calc(100vh - 6.5rem);
+  overflow: hidden;
+  background-color: $color-neutral-05;
+  padding: 0px;
+}
+
+.background {
+  background: url('../../public/static/images/sportcity/groepsles-rooster/yogaImage.png');
+  background-size: cover;
+  background-position: center;
+}
+
+.leftHalf,
+.rightHalf {
+  flex: 1;
+}
+
+.leftHalf {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@include breakpoint(xs) {
+  .container {
+    flex-direction: column-reverse;
+  }
+}
+
+@include breakpoint(sm) {
+  .container {
+    flex-direction: row;
+  }
+}
+```
+
+Ik gebruik column-reverse om de background die ik normaal in de rechter sectie heb om te ruilen met de linker sectie. En dit zet ik op de breakpoint (xs) zodat hij alleen op de kleinste schermbreedte dit doet.
+
+Voor de rest heb ik ook de styling moeten aanpassen voor de groupslessonModal component omdat hij alleen op een bepaalde beeldbreedte een position position moet krijgen en anders gewoon een position relative:
+
+<img width="693" alt="image" src="https://github.com/modous/Stage/assets/34092733/6c1bb1ab-8a36-47ce-bdad-91427ae402e2">
+
+de transform translate(0) zorgt ervoor dat de positie van de div niet verplaatst op de x of y as.
+
 
 
 # Integreren

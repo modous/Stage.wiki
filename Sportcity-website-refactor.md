@@ -42,6 +42,9 @@ De tickets voor het refactoren zijn alleen niet zo uitgebreid:
 
 # Ontwerpen
 
+## Figma designs
+>22-04-2024
+
 Ik kreeg bij het uitwerken van de tickets een Figma bestand mee. Ik moest op basis van dit bestand mijn ticket uitwerken en het pixel perfect namaken. Dit is hoe de bestanden er uit zien:
 
 ![image](https://github.com/modous/Stage/assets/34092733/583ef35c-8bfe-4184-b1af-b21b3dd6ec7b)

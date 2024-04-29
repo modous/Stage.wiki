@@ -96,3 +96,8 @@ Vandaag heb ik een standup gehouden met het web team dat aan Sportcity werkt. Wa
 > 17-04-2024
 
 Wij doen elke dag nog steeds een standup behalve wanneer er een retrospect op dinsdag is ingepland dan doen we dat in plaats van een standup. Vandaag ging ieder weer langs de tickets in het projectboard op Jira en vertelde ik aan welke tickets ik heb gewerkt en dat ik alle overige refactor tickets van de backlog naar de "ready voor dev" heb verplaatst. Waarna ik vertelde dat ik aan de laatste paar refactor tickets zou gaan werken.
+
+## Maandag
+> 29-04-2024
+
+Wij doen nog steeds elke dag een standup met het Sportcity team. Elke ochtend om 10 uur komen wij bij elkaar en verteld iedereen waar die aan gewerkt heeft, waar hij aan gaat werken en of er "blockers" zijn. Hiermee wordt bedoelt of er een probleem is waardoor iemand niet verder kan met zijn taak/werk. Vandaag had iemand van het web team een blocker, Dit ging om iets in AppSignal. Ik vertelde dat ik bezig ben geweest met een paar tickets in de epic: UX improvement. Dit omdat Floor van de design afdeling paar dingen opviel in de live website van Sportcity en hij mij vroeg of ik die kon oplossen. Hij heeft toen de tickets klaargemaakt in Jira en ik heb ze toen kunnen fixen. Verder moesten ik en Jaer nog 3 tickets afronden voor de refactoring maar konden de laatste 2 pas gedaan worden nadat de link component door QA was gekomen. Dit was nog niet het geval dus moesten wij hierop wachten.

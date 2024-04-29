@@ -418,7 +418,19 @@ Hierna heeft mijn buddy Jaer mijn PR nagecheckt en mij comments gegeven. Deze be
 
 Zoals je ziet moest ik ervoor zorgen dat de pagina niet scrollable was. Dit heb ik kunnen fixen en commiten. Ik gebruik commit(amend) om ervoor te zorgen dat ik niet elke keer een nieuwe push hoef te doen voor elke kleine aanpassing. Dit zorgt ervoor dat ik de wijzigingen die ik heb gemaakt toevoeg aan mijn laatste commit. Wel moet ik git push -f gebruiken om dit goed te laten gaan.
 
+Verder zie je dat alle checks hier goed gaan. Dit gaat om de Unit tests en het Vercel deploy process:
 
+<img width="1020" alt="image" src="https://github.com/modous/Stage/assets/34092733/440b2289-3382-4ecf-98a3-0a1c7215c64f">
+
+Hier de Vercel deploy checks:
+
+<img width="928" alt="image" src="https://github.com/modous/Stage/assets/34092733/49b02c90-fe79-4765-a990-fd20de101dbf">
+
+De visit preview link gebruik ik om aan de QA door te geven zodat zij de feature zo snel en makkelijk mogelijk kunnen testen. Dit zet ik overigens in de ticket:
+
+<img width="845" alt="image" src="https://github.com/modous/Stage/assets/34092733/4d4c875a-30da-4bb3-a69a-28d82ac61bfc">
+
+Je ziet hier dat ik de link naar de preview van Vercel heb verstuurd met een extra comment waar hij deze feature kan vinden.
 
 
 

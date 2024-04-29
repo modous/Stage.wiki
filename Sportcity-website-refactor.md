@@ -403,6 +403,26 @@ Ik had nog feedback gekregen op de refactor card info en heb dit gefixt. Het gin
 
 
 
+## Pull request SC-3571: Replace background images start screen
+> 29-04-2024
+
+<img width="1282" alt="image" src="https://github.com/modous/Stage/assets/34092733/e268e641-af0a-47b4-af1a-3de818dce59a">
+
+Ik heb na het implementeren van deze ticket een PR aangemaakt die ik heb verplaatst naar de "peer review" tab:
+
+<img width="1181" alt="image" src="https://github.com/modous/Stage/assets/34092733/737fb525-4224-4453-8d1e-46717578e546">
+
+Hierna heeft mijn buddy Jaer mijn PR nagecheckt en mij comments gegeven. Deze ben ik 1 voor 1 langs gegaan en heb ze na het toepassen van de wijzigingen geclosed. Hier een voorbeeld van de feedback:
+
+<img width="978" alt="image" src="https://github.com/modous/Stage/assets/34092733/2c6c32c9-421c-42e0-a9f0-1f83a4e46019">
+
+Zoals je ziet moest ik ervoor zorgen dat de pagina niet scrollable was. Dit heb ik kunnen fixen en commiten. Ik gebruik commit(amend) om ervoor te zorgen dat ik niet elke keer een nieuwe push hoef te doen voor elke kleine aanpassing. Dit zorgt ervoor dat ik de wijzigingen die ik heb gemaakt toevoeg aan mijn laatste commit. Wel moet ik git push -f gebruiken om dit goed te laten gaan.
+
+
+
+
+
+
 # Testen
 
 ## Yarn Unit tests

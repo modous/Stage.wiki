@@ -459,6 +459,16 @@ Je ziet hier dat ik de link naar de preview van Vercel heb verstuurd met een ext
 
 
 
+## Overzicht pull requests
+>02-05-2024
+
+Hier heb je een overzicht van de tickets waar ik aan gewerkt heb sinds het begin van het Sportcity project. Voor nu zijn het er 37:
+
+<img width="1247" alt="image" src="https://github.com/modous/Stage/assets/34092733/f14b71ad-b86d-4eeb-9b28-e663013fcee2">
+
+
+
+
 
 # Testen
 

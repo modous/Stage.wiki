@@ -3,7 +3,7 @@
 ## Opdracht
 > 11/04/2024
 
-Ik ga de aankomende 2 maanden werken aan het refactoren van de Sportcity website. De website is eerst in javascript geschreven maar wij moeten dat gaan overzetten naar typescript. Ook moeten er testen geschreven worden wanneer nodig en moeten alle referenties worden aangepast. 
+Ik ga de aankomende maand werken aan het refactoren van de Sportcity website. De website is eerst in javascript geschreven maar wij moeten dat gaan overzetten naar typescript. Ook moeten er testen geschreven worden wanneer nodig en moeten alle referenties worden aangepast. 
 
 Tijdens mijn eerste werkdag op het kantoor van Sportcity hebben mijn collega en ik het project op mijn pc geïnstalleerd. Wij moesten het project clonen met een SSH key. Wij moesten hiervoor eerst een key aanmaken in de terminal en hem koppelen aan Github.
 
@@ -37,6 +37,7 @@ Dit is hoe een ticket er uit kan zien binnen het bedrijf:
 De tickets voor het refactoren zijn alleen niet zo uitgebreid:
 
 ![image](https://github.com/modous/Stage/assets/34092733/005bcbfc-25a0-40cd-b547-06f5d1c024e3)
+
 
 
 

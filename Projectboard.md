@@ -15,6 +15,20 @@ Hier kan je goed zien door welke fases de ticket allemaal moet gaan voordat hij 
 <img width="1410" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/027b2629-3299-45a2-9944-02b55082e44e">
 
 
+Hier een voorbeeld van hoe ik samen met Floor van het design team bespreek om een ticket aan te maken voor het beter maken van het menu:
+
+<img width="1257" alt="image" src="https://github.com/modous/Stage/assets/34092733/d84150a0-c236-4cad-96cd-f39d7a896391">
+
+Je kan hier zien dat de QA tests van Mark goed zijn gegaan:
+
+<img width="637" alt="image" src="https://github.com/modous/Stage/assets/34092733/ebe1f75b-7cfe-4500-9c80-6c24a3473031">
+
+Maar nadat het Floor er weer naar keek merkte hij op dat er nog iets verkeerds was aan het menu. Dit heeft hij meteen weer met mij besproken en ik kon dit probleem ook gelijk in deze ticket verder oppakken:
+
+<img width="796" alt="image" src="https://github.com/modous/Stage/assets/34092733/52d0e196-c50d-4229-9b9a-1898829d50c7">
+
+
+
 
 ## Timeline
 >06-05-2024

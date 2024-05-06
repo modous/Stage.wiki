@@ -696,3 +696,20 @@ Wel kan de spacing tussen de lijnen om de item heen wel wat groter zijn. Hier ee
 
 Zoals je ziet gaat de lijn hier over de letters heen waardoor het er niet zo netjes uit ziet.
 
+
+## Pagespeed insights
+>07-05-2025
+
+Hier een Pagespeed insights test van de Sportcity website:
+
+<img width="1434" alt="image" src="https://github.com/modous/Stage/assets/34092733/b082e04e-e372-4605-84c0-e62041506fa4">
+
+Hier zie je dat eigenlijk alleen de performance slecht scoort:
+
+<img width="1261" alt="image" src="https://github.com/modous/Stage/assets/34092733/504648bb-1bf8-4350-a32d-86e5da8430c8">
+
+Hier een lijst aan de problemen die Pagespeed insights aangeeft:
+
+<img width="1015" alt="image" src="https://github.com/modous/Stage/assets/34092733/a896f22e-107f-4a46-954a-7a4159d284e1">
+
+Je ziet hier dat het grootste probleem ligt aan hoe de javascript gecodeerd is en dat de plaatjes nog vrij groot zijn.

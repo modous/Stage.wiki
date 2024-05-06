@@ -101,3 +101,11 @@ Wij doen elke dag nog steeds een standup behalve wanneer er een retrospect op di
 > 29-04-2024
 
 Wij doen nog steeds elke dag een standup met het Sportcity team. Elke ochtend om 10 uur komen wij bij elkaar en verteld iedereen waar die aan gewerkt heeft, waar hij aan gaat werken en of er "blockers" zijn. Hiermee wordt bedoelt of er een probleem is waardoor iemand niet verder kan met zijn taak/werk. Vandaag had iemand van het web team een blocker, Dit ging om iets in AppSignal. Ik vertelde dat ik bezig ben geweest met een paar tickets in de epic: UX improvement. Dit omdat Floor van de design afdeling paar dingen opviel in de live website van Sportcity en hij mij vroeg of ik die kon oplossen. Hij heeft toen de tickets klaargemaakt in Jira en ik heb ze toen kunnen fixen. Verder moesten ik en Jaer nog 3 tickets afronden voor de refactoring maar konden de laatste 2 pas gedaan worden nadat de link component door QA was gekomen. Dit was nog niet het geval dus moesten wij hierop wachten.
+
+## Maandag
+> 06-05-2024
+
+Vandaag hebben wij alweer met zijn allen een standup op kantoor gedaan met op een groot scherm een tijdlijn van waar we zijn wat we gedaan hebben en wat er nog moet gebeuren. Iedereen heeft weer verteld waar hij tegen aan liep en wat wel lekker gaat. Zo heb ik verteld dat ik sinds afgelopen vrijdag klaar was met de tickets die ik moest doen maar dat ik met mijn buddy Jaer nog moet kijken naar de tickets omdat deze opgesplitst moeten worden in kleinere tickets. Zo ziet de tijdlijn er uit:
+
+<img width="1440" alt="image" src="https://github.com/modous/Stage/assets/34092733/f828e4ea-59b3-45db-9ce8-f8556847c742">
+

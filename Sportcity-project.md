@@ -665,7 +665,7 @@ Ook heb ik de website op verschillende devices getest. Op elke device ziet de we
 
 Samsung galaxy s22 ultra:
 
-![image](https://github.com/modous/Stage/assets/34092733/bf1cda93-69ed-45e7-8efc-2c2798a78b89)
+<img width="222" alt="image" src="https://github.com/modous/Stage/assets/34092733/9a0ef774-d56d-43a6-bc5e-cf09e762104e">
 
 MacBook Pro:
 

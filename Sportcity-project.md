@@ -637,3 +637,43 @@ De best practices score was ook niet bepaald al te best en dit komt door de grot
 In de toekomst support een nieuwere versie van Google geen third party cookies meer. 
 
 
+
+## Browser test
+>06-05-2024
+
+Ik heb de Sportcity website in meerdere browsers getest. Op elke browser ziet de website er hetzelfde uit door de reset file die wordt geïmplementeerd. De website doet het daarom prima op elke browser:
+
+Google chrome:
+
+<img width="1440" alt="image" src="https://github.com/modous/Stage/assets/34092733/f0cd802d-5e5f-40e2-bb50-b4fe3dfb422b">
+
+Safari:
+
+<img width="1226" alt="image" src="https://github.com/modous/Stage/assets/34092733/3b15719d-d8d2-4d36-b11e-df1f2bbdf341">
+
+Opera gx:
+
+<img width="1439" alt="image" src="https://github.com/modous/Stage/assets/34092733/5083e3f8-f8da-404c-8b6e-2336a7f36f9d">
+
+
+## Device test
+>06-05-2024
+
+Ook heb ik de website op verschillende devices getest. Op elke device ziet de website er ook gewoon hetzelfde uit door de reset file. Zo ziet de reset file er uit:
+
+<img width="714" alt="image" src="https://github.com/modous/Stage/assets/34092733/e6163dd7-c781-4833-895d-6890f520cb07">
+
+Samsung galaxy s22 ultra:
+
+![image](https://github.com/modous/Stage/assets/34092733/bf1cda93-69ed-45e7-8efc-2c2798a78b89)
+
+MacBook Pro:
+
+<img width="1440" alt="image" src="https://github.com/modous/Stage/assets/34092733/d8177e45-d1f7-464c-8ab9-5c97ae306863">
+
+Ipad Mini:
+
+<img width="514" alt="image" src="https://github.com/modous/Stage/assets/34092733/13e686b6-7b51-467c-a6bc-84655214bbe9">
+
+
+

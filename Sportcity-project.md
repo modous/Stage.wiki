@@ -602,5 +602,38 @@ Hier de uitkomst van alle tests van sportcity inclusief mijn test:
 
 <img width="1057" alt="image" src="https://github.com/modous/Stage/assets/34092733/e298c068-dc18-4c9b-902d-71fc979863e1">
 
+## Lighthouse test
+>06-05-2024
+
+Ik heb een lighthouse test gedaan op de mobiele website van Sportcity. Daar is dit uitgekomen:
+
+<img width="1090" alt="image" src="https://github.com/modous/Stage/assets/34092733/be4cb82d-c220-49e3-ba57-33ebe794c63c">
+
+Je ziet dat de performance erg slecht is vergeleken met de accessibility.
+
+Dit is de performance grafief:
+
+<img width="692" alt="image" src="https://github.com/modous/Stage/assets/34092733/e2ca8849-4246-4ac8-a491-c3a73f8605f0">
+
+Je ziet dat CLS wel een goede score heeft. Dit betekend dat er geen elementen boven elkaar schuiven naarmate de schermbreedte veranderd.
+
+Hier een overzicht van de secondes die de website verliest per metric:
+
+<img width="759" alt="image" src="https://github.com/modous/Stage/assets/34092733/74275276-8a07-4910-bdf7-0183e3206e53">
+
+Je ziet hier dat het grootste probleem ligt aan het renderen van Javascript en het laden van een image(in dit geval de header image):
+
+<img width="800" alt="image" src="https://github.com/modous/Stage/assets/34092733/aae27f44-088c-4e0f-ac08-9929357f9c23">
+
+Voor accessibility is er alleen een klein probleem met de semantische order van de HTML elementen in de navigatiebalk:
+
+<img width="767" alt="image" src="https://github.com/modous/Stage/assets/34092733/882858f5-f79c-461c-874c-294b6080633c">
+
+
+De best practices score was ook niet bepaald al te best en dit komt door de grote aantal third party cookies en missing source maps voor javascript:
+
+<img width="816" alt="image" src="https://github.com/modous/Stage/assets/34092733/a4467b82-9d70-4445-b837-aab7b498c434">
+
+In de toekomst support een nieuwere versie van Google geen third party cookies meer. 
 
 

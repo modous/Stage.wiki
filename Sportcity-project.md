@@ -46,7 +46,7 @@ De tickets voor het refactoren zijn alleen niet zo uitgebreid:
 ## Figma designs
 >22-04-2024
 
-Ik kreeg bij het uitwerken van de tickets een Figma bestand mee. Ik moest op basis van dit bestand mijn ticket uitwerken en het pixel perfect namaken. Dit is hoe de bestanden er uit zien:
+Ik kreeg bij het uitwerken van 1 van de tickets een Figma bestand mee. Ik moest op basis van dit bestand mijn ticket uitwerken en het pixel perfect namaken. Dit is hoe de bestanden er uit zien:
 
 ![image](https://github.com/modous/Stage/assets/34092733/583ef35c-8bfe-4184-b1af-b21b3dd6ec7b)
 
@@ -63,6 +63,23 @@ Hiernaast heb ik ook een breakdown schets geprobeerd te maken van het design op 
 Hier zie je ook al een beetje wat ik wil doen. Zo zie je dat ik de GroupLessonsModal een position absolute geef zodat ik dit component over de andere 2 divjes heen krijg.
 
 Hier een link naar het Figma bestand: https://www.figma.com/file/JPdOXIpbiGVTHPD7Wh8nKY/Sportcity?type=design&node-id=0%3A1&mode=design&t=TzRQAOO2jPrT4Zt8-1
+
+
+Dit is een overzicht van alle designs die gemaakt zijn voor Sportcity:
+
+<img width="883" alt="image" src="https://github.com/modous/Stage/assets/34092733/6495e163-9a49-499a-bd53-eda415954056">
+
+Je ziet ook dat er goed over nagedacht is hoe de website er uit moet zien op elke screensize, dit maakt het voor de programmeur ook veel makkelijker:
+
+<img width="573" alt="image" src="https://github.com/modous/Stage/assets/34092733/9b5d7f11-0c10-41a4-a448-5659f5a7d624">
+
+
+## Improve menu schetsen
+>03-05-2024
+
+Voor de ticket "Improve menu" moest ik het menu zo maken als hoe het er uit zou zien in het Figma bestand dat gemaakt was. Dit figma bestand is te vinden in de ticket zelf zodat je ook precies weet waar je naar moet kijken. Dit is het design dat ik hem gekregen voor deze ticket:
+
+<img width="617" alt="image" src="https://github.com/modous/Stage/assets/34092733/544c8cdc-b59e-44d4-a597-ba01aeab32bf">
 
 
 

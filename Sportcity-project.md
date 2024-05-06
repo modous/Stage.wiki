@@ -676,4 +676,23 @@ Ipad Mini:
 <img width="514" alt="image" src="https://github.com/modous/Stage/assets/34092733/13e686b6-7b51-467c-a6bc-84655214bbe9">
 
 
+## Tab test
+>06-05-2024
+
+Ik heb een tab test gedaan door de website en die ziet er prima uit:
+
+<img width="1309" alt="image" src="https://github.com/modous/Stage/assets/34092733/7600224d-c9d1-4899-88c4-cf3392246aab">
+
+<img width="531" alt="image" src="https://github.com/modous/Stage/assets/34092733/834643d4-31c2-42e2-a674-c3946203b603">
+
+<img width="421" alt="image" src="https://github.com/modous/Stage/assets/34092733/5f0452f0-731c-456e-845c-97e21e4c5de9">
+
+
+Je ziet duidelijk een blauwe rand om de item heen en als je door tabt dan gaat de scherm ook soepel met je mee.
+
+Wel kan de spacing tussen de lijnen om de item heen wel wat groter zijn. Hier een goed voorbeeld ervan:
+
+<img width="353" alt="image" src="https://github.com/modous/Stage/assets/34092733/7d910a5d-c894-4321-bb91-efca3a5e3470">
+
+Zoals je ziet gaat de lijn hier over de letters heen waardoor het er niet zo netjes uit ziet.
 

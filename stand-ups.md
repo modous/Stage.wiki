@@ -109,3 +109,13 @@ Vandaag hebben wij alweer met zijn allen een standup op kantoor gedaan met op ee
 
 <img width="1440" alt="image" src="https://github.com/modous/Stage/assets/34092733/f828e4ea-59b3-45db-9ce8-f8556847c742">
 
+
+## Dinsdag
+> 07-05-2024
+
+Vandaag houden wij weer een standup. 
+
+
+Zoals eerder verteld doen wij elke 2 weken een web department meeting. Hierin roteren we om de beurt om iets te zeggen over iets nieuws over het vak of iets waar je trots op bent en aan hebt gewerkt in een project. Ook houden wij retro web elke 2 weken waarin we kijken wat er beter kan en wat wel al goed gaat. En houden we ook een web refinement sessie waar we naar de backlog kijken van het project en kijken wat er allemaal gedaan moet worden en of er dingen aangepast moeten worden. Dit is hoe een werkweek er uit kan zien:
+
+<img width="928" alt="image" src="https://github.com/modous/Stage/assets/34092733/28a87272-f81f-4f81-a115-2ee2a44bd5ee">

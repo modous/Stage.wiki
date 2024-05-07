@@ -436,14 +436,14 @@ Vandaag heb ik gewerkt aan het verbergen van een button wanneer de image slider 
 
 Ik heb eerst useState geïmporteerd en hier 2 constanten gemaakt die ik allebij true als waarde geef:
 
-```ejs
+```typescript
 const [showLeftArrow, setShowLeftArrow] = useState(true);
   const [showRightArrow, setShowRightArrow] = useState(true);
 ```
 
 Hierna importeer ik de useEffect en gebruik ik deze hook om de scroll event listener op te zetten op het galerij element. Deze activeert de checkScrollPositie functie om de buttons wel of niet te laten zien op basis van de scroll positie. Ook heeft deze hook cleanup logica om de event listener te verwijderen wanneer het component niet gebruikt wordt:
 
-```ejs
+```typescript
 useEffect(() => {
     const checkScrollPosition = () => {
       if (ref.current) {

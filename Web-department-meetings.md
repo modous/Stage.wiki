@@ -1,11 +1,12 @@
 # Web department meetings
->15-04-2024
+>07-05-2024
 
 Elke 2 weken hebben wij op de woensdag een web department meeting waarbij iemand verteld over waar hij mee bezig is of een nieuw interessant code onderwerp. Zo blijven ze altijd up to date met de nieuwste technieken:
 
 <img width="724" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/46bcd1f0-6738-4581-b88a-6951a7f3dcdd">
 
-Ik ben zelf ook aan de beurt geweest en vertelde over mijn project en wat ik heb geleerd. Ook heb ik verteld waarmee ik de aankomende tijd bezig zou zijn. Ik heb hier ook verteld over mijn portfolio en waaruit hij is opgebouwd en met welke technieken ik werk.
+Zelf ben ik ook aan de beurt geweest. Ik heb hier verteld over de typescript cursus die ik eerst heb gevolgd waarna ik de Todo lijst applicatie heb gemaakt. Hier vertelde ik dat alles voor mij nog nieuw was en ik dus erg veel heb geleerd in deze periode. Hierna vertelde ik dat ik te werk ben gegaan bij Sportcity waar ik samen met Jaer de hele website heb gerefactored van javascript naar typescript en ik daarna ook een paar design tickets heb opgepakt waar ik verder ook nog niet eerder met SCSS gewerkt had maar ik dit snel heb kunnen oppakken. Tijdens dit project heb ik ook voor school een express/nodeJS project moeten maken. Ik heb mijn portfolio laten zien en welke Headless CMS ik hiervoor gebruikt heb en hoe mijn schema er uit zag. Ook vertelde ik waarom ik voor Hygraph gekozen had en dat ik dit ook zou aanraden aan anderen. Verder heb ik verteld waarmee ik de aankomende tijd bezig mee zou zijn.
+
 
 
 

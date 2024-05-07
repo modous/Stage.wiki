@@ -46,5 +46,11 @@ Ook volg ik het nextJS kanaal omdat ik nu zelf ook in nextJS werk en hier beter 
 
 <img width="614" alt="image" src="https://github.com/modous/Stage/assets/34092733/761d7eaf-088b-4c29-ad1a-ed3f49ffa653">
 
+# ChatGPT
+
+Ook gebruik ik ChatGPT om de nieuwste weetjes van bijvoorbeeld nextjs of javascript/css te achterhalen. Maar verder gebruik ik ChatGPT ook vaak om te vragen wat de code doet. Ik probeer altijd de code te snappen en als ik soms nog achterliggende vragen heb ok ik iets niet helemaal 100% weet dan vraag ik aan ChatGPT om de code uit te leggen. Hier een voorbeeld van hoe ik dit soms doe:
+
+<img width="823" alt="image" src="https://github.com/modous/Stage/assets/34092733/123e259b-61be-4042-9362-8065e6315168">
+
 
 

@@ -87,6 +87,20 @@ Je ziet ook dat er goed over nagedacht is hoe de website er uit moet zien op elk
 
 <img width="573" alt="image" src="https://github.com/modous/Stage/assets/34092733/9b5d7f11-0c10-41a4-a448-5659f5a7d624">
 
+Ook zijn de schetsen verdeeld in atoms/molecules en organisms. Dit is hoe de atoms/molecules er uit zien:
+
+<img width="1158" alt="image" src="https://github.com/modous/Stage/assets/34092733/15d4cfd2-9a5a-4f32-9f05-b59b3b98577b">
+
+Hier een voorbeeld van de layout:
+
+<img width="733" alt="image" src="https://github.com/modous/Stage/assets/34092733/04476886-3db9-431d-a729-aedb707fbce4">
+
+Hier een voorbeeld van de logo's en kleuren:
+
+<img width="882" alt="image" src="https://github.com/modous/Stage/assets/34092733/729ed4ae-37bc-4db7-95b5-84b96182cda3">
+
+
+
 
 ## Improve menu schetsen
 >03-05-2024

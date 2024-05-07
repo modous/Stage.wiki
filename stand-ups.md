@@ -119,3 +119,8 @@ Vandaag houden wij weer een standup.
 Zoals eerder verteld doen wij elke 2 weken een web department meeting. Hierin roteren we om de beurt om iets te zeggen over iets nieuws over het vak of iets waar je trots op bent en aan hebt gewerkt in een project. Ook houden wij retro web elke 2 weken waarin we kijken wat er beter kan en wat wel al goed gaat. En houden we ook een web refinement sessie waar we naar de backlog kijken van het project en kijken wat er allemaal gedaan moet worden en of er dingen aangepast moeten worden. Dit is hoe een werkweek er uit kan zien:
 
 <img width="928" alt="image" src="https://github.com/modous/Stage/assets/34092733/28a87272-f81f-4f81-a115-2ee2a44bd5ee">
+
+En hier zie je een voorbeeld van een retro web sessie:
+
+<img width="930" alt="image" src="https://github.com/modous/Stage/assets/34092733/83bbe0a6-4cf8-40dc-a634-604f5349e665">
+

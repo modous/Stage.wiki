@@ -34,4 +34,17 @@ Ik krijg van mijn buddy en andere collegas videos en blogs gedeeld over het vakg
 
 <img width="705" alt="image" src="https://github.com/modous/Todo-challenge/assets/34092733/82e900a7-2b8b-4aa2-9116-13a7db92782e">
 
+# Twitter
+
+Ook volg ik accounts op twitter die de laatste nieuwtjes uitbrengen en soms ook leuke weetjes delen:
+
+<img width="622" alt="image" src="https://github.com/modous/Stage/assets/34092733/7b69fa1b-63ec-4fc8-a9a8-63029af00bf9">
+
+<img width="617" alt="image" src="https://github.com/modous/Stage/assets/34092733/4d0ad335-a71c-49d6-a227-ce71b521f139">
+
+Ook volg ik het nextJS kanaal omdat ik nu zelf ook in nextJS werk en hier beter in wil worden:
+
+<img width="614" alt="image" src="https://github.com/modous/Stage/assets/34092733/761d7eaf-088b-4c29-ad1a-ed3f49ffa653">
+
+
 

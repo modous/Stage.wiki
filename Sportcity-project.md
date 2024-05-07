@@ -16,6 +16,20 @@ Je wilt niet dat elke keer wanneer je je visual studio code applicatie opnieuw o
 fnm alias default 18
 ```
 
+Om alle packages te installeren gebruik je het volgende:
+
+```
+yarn install
+```
+Hierna voer je het volgende uit:
+
+```
+npm install --global yarn 
+```
+
+"yarn install" wordt gebruikt binnen een project directory om dependencies voor dat specifieke project te installeren met behulp van Yarn, terwijl "npm install --global yarn" wordt gebruikt om "Yarn" globaal op je systeem te installeren, waardoor je de "Yarn" command vanuit elke directory kan gebruiken.
+
+
 dit is hoe je het project lokaal start:
 ```
 yarn dev

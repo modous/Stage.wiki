@@ -429,6 +429,65 @@ de transform translate(0) zorgt ervoor dat de positie van de div niet verplaatst
 
 
 
+## feature disable button at the end of the photos
+> 07-05-2024
+
+Vandaag heb ik gewerkt aan het verbergen van een button wanneer de image slider helemaal links of rechts is in de carousel. Dit is hoe ik het heb aangepakt:
+
+Ik heb eerst useState geïmporteerd en hier 2 constanten gemaakt die ik allebij true als waarde geef:
+
+```ejs
+const [showLeftArrow, setShowLeftArrow] = useState(true);
+  const [showRightArrow, setShowRightArrow] = useState(true);
+```
+
+Hierna importeer ik de useEffect en gebruik ik deze hook om de scroll event listener op te zetten op het galerij element. Deze activeert de checkScrollPositie functie om de buttons wel of niet te laten zien op basis van de scroll positie. Ook heeft deze hook cleanup logica om de event listener te verwijderen wanneer het component niet gebruikt wordt:
+
+```ejs
+useEffect(() => {
+    const checkScrollPosition = () => {
+      if (ref.current) {
+        const { scrollLeft, scrollWidth, clientWidth } = ref.current;
+        setShowRightArrow(scrollLeft < scrollWidth - clientWidth);
+        setShowLeftArrow(scrollLeft > 0);
+      }
+    };
+
+    if (ref.current) {
+      ref.current.addEventListener('scroll', checkScrollPosition);
+      return () => {
+        if (ref.current) {
+          ref.current.removeEventListener('scroll', checkScrollPosition);
+        }
+      };
+    }
+  }, []);
+```
+
+Verder voeg ik de classNames toe aan de buttons zodat de buttons de juiste styling meekrijgen en de button dus gehide wordt wanneer de slider positie helemaal links of rechts is:
+
+```ejs
+ <div className={classNames(styles.button, styles.left)}>
+            <IconButton
+              icon={<Icons.ArrowLeft />}
+              onClick={handlePreviousClick}
+              accessibleLabel={formatMessage('club-detail.gallery.left')}
+              className={classNames({ [styles.hide]: !showLeftArrow })}
+            />
+          </div>
+
+          <div className={classNames(styles.button, styles.right)}>
+            <IconButton
+              icon={<Icons.ArrowRight />}
+              onClick={handNextClick}
+              accessibleLabel={formatMessage('club-detail.gallery.right')}
+              className={classNames({ [styles.hide]: !showRightArrow })}
+            />
+          </div>
+```
+
+
+
 # Integreren
 
 ## Pull request SC-1507: Refactor loading indicator

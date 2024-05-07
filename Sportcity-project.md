@@ -429,7 +429,7 @@ de transform translate(0) zorgt ervoor dat de positie van de div niet verplaatst
 
 
 
-## feature disable button at the end of the photos
+## Feature disable button at the end of the photos
 > 07-05-2024
 
 Vandaag heb ik gewerkt aan het verbergen van een button wanneer de image slider helemaal links of rechts is in de carousel. Dit is hoe ik het heb aangepakt:

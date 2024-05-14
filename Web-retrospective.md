@@ -23,3 +23,30 @@ Hierna konden wij de kladblaadje invullen en op "continue", "stop", "start" en "
 ## Actions
 <img width="501" alt="image" src="https://github.com/modous/Stage/assets/34092733/5949dc38-2e2c-4729-9371-f863d6a932e6">
 
+
+# Web team retrospective
+>14-05-2024
+
+vandaag hebben we weer een retrospective gedaan. Ik ben hier het gele kladblaadje en we kregen weer 7 minuten om alles in te vullen. Hierna gingen wij weer langs elke ticket en legde iedereen zijn eigen kladblaadje uit. Hier zie je hoe een retrospect board er uit ziet:
+
+<img width="1066" alt="image" src="https://github.com/modous/Stage/assets/34092733/2f506abd-e93f-4065-89d3-3977152115e9">
+
+## Continue
+<img width="586" alt="image" src="https://github.com/modous/Stage/assets/34092733/b5ba979b-a617-46a6-8b7c-3acc51c4c7ea">
+
+
+## Stop
+<img width="528" alt="image" src="https://github.com/modous/Stage/assets/34092733/6189f9a0-26f5-4168-8ca3-05af2afeaa26">
+
+
+## Start
+<img width="480" alt="image" src="https://github.com/modous/Stage/assets/34092733/e8e28ea0-9b23-4474-b6b2-c5260ac4d499">
+
+
+## Actions
+<img width="508" alt="image" src="https://github.com/modous/Stage/assets/34092733/86075e0f-3db0-497d-a331-ac9d1e294824">
+
+
+Na de retrospect deden we ook een standup omdat we al 2 dagen geen standup hebben gedaan door de we refinement en andere meetings:
+
+<img width="1440" alt="image" src="https://github.com/modous/Stage/assets/34092733/2b54869c-0b79-4a91-9d48-efba9c50ff39">

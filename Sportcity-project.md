@@ -110,6 +110,14 @@ Voor de ticket "Improve menu" moest ik het menu zo maken als hoe het er uit zou 
 <img width="617" alt="image" src="https://github.com/modous/Stage/assets/34092733/544c8cdc-b59e-44d4-a597-ba01aeab32bf">
 
 
+## Pixel verschil meten
+>14-05-2024
+
+Ik gebruik Figma om te kijken hoeveel pixels een bepaalde item staat van een ander. Dit omdat het niet altijd even makkelijk te checken is hoeveel padding/margin of top/bottom er gegeven is. Dit doe ik door een screenshot te maken en er een frame overheen te plaatsen. Je kan zo goed zien hoeveel pixels verschil in de breedte/lengte is:
+
+<img width="1113" alt="image" src="https://github.com/modous/Stage/assets/34092733/3294625b-9bb8-4804-904e-63de53e81225">
+
+
 
 
 # Bouwen

@@ -495,6 +495,39 @@ Verder voeg ik de classNames toe aan de buttons zodat de buttons de juiste styli
 ```
 
 
+## Feature improve customer friendly 404 error message
+> 16-05-2024
+
+Vandaag heb ik gewerkt aan de 404 error pagina. Dit is hoe hij er eerst uit zag:
+
+![image](https://github.com/modous/Stage/assets/34092733/41713ac5-d601-4758-862f-276e5e3ed75a)
+
+Dit is hoe hij er volgens het design uit moest zien:
+
+<img width="761" alt="image" src="https://github.com/modous/Stage/assets/34092733/0742ebdf-8d08-489e-9921-9b33145a9fdc">
+
+
+Ik heb eerst een nieuwe 400 error folder moeten maken met daar de nieuwe pagina:
+
+<img width="236" alt="image" src="https://github.com/modous/Stage/assets/34092733/abda0fc5-2d48-467e-9fa7-82118644d898">
+
+Zoals je ziet was er ook al een error 500 pagina. Ik heb deze pagina gekopieerd en aangepast naar hoe de 404 er uit moest zien. Verder heb ik de errorhandler pagina aangepast zodat je mijn pagina zou zien en niet de oude component:
+
+<img width="920" alt="image" src="https://github.com/modous/Stage/assets/34092733/68b0804b-6bc7-4e90-b425-193554704545">
+
+In de nl.json file zorg ik ervoor dat de tekst er in staat zodat deze straks ook makkelijk te vertalen is naar het engels:
+
+<img width="1394" alt="image" src="https://github.com/modous/Stage/assets/34092733/01cdbac2-48fb-40a1-b009-3d5679fc6248">
+
+
+Zo laat ik de message zien in de html(als een child): 
+
+<img width="495" alt="image" src="https://github.com/modous/Stage/assets/34092733/aeaa7656-3a49-46bc-b93f-b7ab3e32d387">
+
+
+
+
+
 
 # Integreren
 

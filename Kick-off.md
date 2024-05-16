@@ -9,6 +9,7 @@ Ik heb een half uur de tijd gekregen om mijn applicaties te installeren die ik n
 
 ## QA
 >06-02-2024
+
 Wij krijgen gedurende deze week allemaal onboarding meetings waarbij we kennis maken met alle afdelingen van Move. Vandaag als voorbeeld hebben wij kennis gemaakt met de QA(quality assurance) en de Android dev team. Tijdens deze meetings geven de afdelingen een kleine presentatie over wie zei zijn en wat ze doen binnen het bedrijf. Ook vertellen wij(de stagiaires) wie we zijn en wat we doen. Het gesprek wordt soms in het engels gehouden als er iemand bij zit die alleen engels spreekt. 
 
 ## Security

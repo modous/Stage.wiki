@@ -124,3 +124,8 @@ En hier zie je een voorbeeld van een retro web sessie:
 
 <img width="930" alt="image" src="https://github.com/modous/Stage/assets/34092733/83bbe0a6-4cf8-40dc-a634-604f5349e665">
 
+
+## Donderdag
+> 16-05-2024
+
+Vandaag hebben wij ook weer gewoon een standup gedaan. Iedereen heeft weer verteld waarmee hij bezig is geweest en wat hij gaat doen. Zo heb ik verteld dat ik klaar was met de improve carousel ticket en dat ik al op de helft was van de customer friendly 404 ticket. 

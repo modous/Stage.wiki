@@ -524,6 +524,109 @@ Zo laat ik de message zien in de html(als een child):
 
 <img width="495" alt="image" src="https://github.com/modous/Stage/assets/34092733/aeaa7656-3a49-46bc-b93f-b7ab3e32d387">
 
+In de Icons index.js file zorg ik ervoor dat ik de Icon die ik nodig heb importeer en in de icon variabele lijst zet. Dit worden allemaal SVG components:
+
+<img width="800" alt="image" src="https://github.com/modous/Stage/assets/34092733/49fe11c9-446b-4703-a1b2-1ed177c75863">
+
+
+Hierna importeer ik ze zo in mijn html:
+
+
+<img width="631" alt="image" src="https://github.com/modous/Stage/assets/34092733/b6cc43f6-affa-4dc6-87d2-adf49d65df13">
+
+```typescript
+<Icons.UniqueBuildingLarge className={styles.cardLarge} />
+```
+
+Voor de rest heb ik alles gestyled zodat ze er op de juiste manier uit zien:
+
+```scss
+.tilesContainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding-bottom: 5rem;
+
+  @include breakpoint(md) {
+    flex-wrap: nowrap;
+    flex-direction: row;
+  }
+}
+
+.tiles {
+  color: black;
+  width: 10.4rem;
+  height: 10.4rem;
+  padding: 1.2rem;
+  padding-top: 0.6rem;
+  margin: 1rem;
+  border: 1px solid #d0d0d0;
+  border-radius: 1.6rem;
+  background-color: white;
+  box-shadow: 0px 6px 16px 0px #100f0d14;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+
+  word-wrap: break-word;
+  &:hover {
+    color: #fff;
+    background-color: $color-neutral-01;
+    border-color: $color-neutral-01;
+    box-shadow: 0px 6px 16px 0px rgba(16, 15, 13, 0.32);
+    text-decoration: none;
+    transition: $transition-01;
+    .detail {
+      color: $color-neutral-04;
+    }
+    .cardLarge {
+      filter: brightness(0) invert(1);
+    }
+  }
+
+  @include breakpoint(sm) {
+    .line {
+      display: none;
+    }
+    .detail {
+      display: block;
+    }
+    .cardLarge {
+      margin-top: 2.5rem;
+      width: 5.6rem;
+      height: 5.6rem;
+    }
+    line-height: 1.4;
+    min-width: 18rem;
+    min-height: 18rem;
+  }
+}
+
+.link {
+  text-decoration: none;
+}
+
+.detail {
+  color: gray;
+  display: none;
+  font-size: 1.4rem;
+}
+
+.tileH4 {
+  line-height: 2rem;
+  font-size: 1.4rem;
+  margin-top: -0.5rem;
+}
+
+.cardLarge {
+  width: 4.8rem;
+  height: 4.8rem;
+}
+
+```
+
+
 
 
 

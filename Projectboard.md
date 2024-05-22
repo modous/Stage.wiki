@@ -33,6 +33,6 @@ Maar nadat het Floor er weer naar keek merkte hij op dat er nog iets verkeerds w
 ## Timeline
 >06-05-2024
 
-Tijdens onze standups wordt de tijdlijn op een groot scherm getoond en zien wij goed waar we staan, waar we mee bezig zijn en wat er gebeurd is. Door dit te doen houden we goed overzicht op het project en weten we of we op schema lopen of niet. Hier zie je hoe de tijdlijn er uit ziet:
+Tijdens onze retrospect meetings wordt de tijdlijn op een groot scherm getoond en zien wij goed waar we staan, waar we mee bezig zijn en wat er gebeurd is. Door dit te doen houden we goed overzicht op het project en weten we of we op schema lopen of niet. Hier zie je hoe de tijdlijn er uit ziet:
 
 <img width="1440" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/ef79022e-c0a4-468a-a29e-138c2a25996e">

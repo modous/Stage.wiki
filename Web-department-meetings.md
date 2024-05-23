@@ -89,3 +89,5 @@ Provides an autocomplete interface for input elements. Each list contains a set 
 <label htmlFor="file">File progress:</label>
 <progress id="file" max="100" value="70"></progress>
 ```
+
+<img width="1440" alt="image" src="https://github.com/modous/Stage/assets/34092733/54ba80fd-6a52-489c-b83c-b4c94bf3e0a6">

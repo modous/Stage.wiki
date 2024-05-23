@@ -80,6 +80,9 @@ Provides an autocomplete interface for input elements. Each list contains a set 
 </datalist>
 ```
 
+<img width="1438" alt="image" src="https://github.com/modous/Stage/assets/34092733/c0fa2fcc-ce71-4bb9-b3ab-1c672402b604">
+
+
  ## progress: For displaying the progress of a task 
 
 ```typescript

@@ -51,6 +51,11 @@ To specify details that the user can open and close on demand (such as accordion
 This makes it clear to both users and search engines that the content within details is supplementary and can be expanded or collapsed.
 
 
+<img width="1439" alt="image" src="https://github.com/modous/Stage/assets/34092733/068b061f-e4ad-44ae-9a77-2cbcee1a6a19">
+
+
+
+
 ## datalist 
 
 Provides an autocomplete interface for input elements. Each list contains a set of option elements that have an associated value. When linked to an input using the “list” attribute, it can provide a drop-down list or even display suggestions as the user types.

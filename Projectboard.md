@@ -10,9 +10,15 @@ Dit is hoe een ticket er uit ziet binnen het project:
 
 <img width="1280" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/95bc9b8c-6d7d-4070-afb7-7fdb3a6f7dbb">
 
+
 Hier kan je goed zien door welke fases de ticket allemaal moet gaan voordat hij naar "done" gaat(de live versie van de website). Je ziet dat er een max aantal tickets in de "Peer review" kolom mogen zitten. In dit geval zitten er nu 6 tickets in terwijl 4 de max is. Deze worden dan zo spoedig mogelijk opgepakt zodat deze kolom niet te vol raakt.
 
 <img width="1410" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/027b2629-3299-45a2-9944-02b55082e44e">
+
+
+Als ik klaar ben met de ticket en hem laat reviewen dan laat ik ook gelijk een comment achter voor de QA afdeling. Hierin vertel ik waar je de veranderingen kan vinden en plaats ik de link van de testomgeving er in:
+
+<img width="846" alt="image" src="https://github.com/modous/Stage/assets/34092733/aa89c892-9747-4e41-a32a-3cf9e8ca284d">
 
 
 Hier een voorbeeld van hoe ik samen met Floor van het design team bespreek om een ticket aan te maken voor het beter maken van het menu:

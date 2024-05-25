@@ -10,7 +10,7 @@ Dit is hoe een ticket er uit ziet binnen het project:
 
 <img width="1280" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/95bc9b8c-6d7d-4070-afb7-7fdb3a6f7dbb">
 
-Hier kan je goed zien door welke fases de ticket allemaal moet gaan voordat hij naar "done" gaat(de live versie van de website).
+Hier kan je goed zien door welke fases de ticket allemaal moet gaan voordat hij naar "done" gaat(de live versie van de website). Je ziet dat er een max aantal tickets in de "Peer review" kolom mogen zitten. In dit geval zitten er nu 6 tickets in terwijl 4 de max is. Deze worden dan zo spoedig mogelijk opgepakt zodat deze kolom niet te vol raakt.
 
 <img width="1410" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/027b2629-3299-45a2-9944-02b55082e44e">
 

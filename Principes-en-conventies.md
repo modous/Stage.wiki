@@ -171,6 +171,10 @@ De Figma design moet pixel perfect nagebouwd worden. De afmetingen worden dus va
 
 Voor de Sportcity webpagina moet alles responsive zijn en op elk device gebruikt kunnen worden. Zo zijn er altijd verschillende Figma designs voor elke afmeting en wordt in de code gebruik gemaakt van een variabele scss file waar alle afmetingen gedefinieerd zijn. Deze afmetingen gebruiken wij zodat we in de code voor elke afmeting andere css toepassen zodat alles er netjes volgens het design uit ziet op elk mogelijke device.
 
+Hier zijn de afmetingen en breakpoints die we gebruiken:
+
+<img width="624" alt="image" src="https://github.com/modous/Stage/assets/34092733/40e93347-68aa-4423-91a2-e034e4d20632">
+
 
 ## Types
 

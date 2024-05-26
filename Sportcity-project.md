@@ -60,7 +60,7 @@ De tickets voor het refactoren zijn alleen niet zo uitgebreid:
 ## SportCity Sitemap
 >22-04-2024
 
-Ik heb voor de website van SportCity een sitemap gemaakt om een overzicht te creëren over hoe je bij elke pagina komt. Dit heeft mij veel geholpen bij het vinden van bepaalde pagina's maar ook kon je de structuur hiervan vinden in de code. 
+Ik heb voor de website van SportCity een sitemap gemaakt om een overzicht te creëren over hoe je bij elke pagina komt. Dit heeft mij veel geholpen bij het vinden van bepaalde pagina's maar ook kon je de structuur hiervan vinden in de code. Zoals je ziet is er een funnel in de sitemap te vinden. Dit is de hoofdbron van alle inkomsten van sportcity. Hier betaal je namelijk voor de lidmaatschap waarvoor je kiest. Wij zorgen ervoor dat de funnel ten alle tijden te bereiken is en goed werkt.
 
 Zo ziet de sitemap er uit:
 

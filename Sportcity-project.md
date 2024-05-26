@@ -69,7 +69,7 @@ Zo ziet de sitemap er uit:
 
 
 ## Figma designs
->22-04-2024
+>24-04-2024
 
 Ik kreeg bij het uitwerken van 1 van de tickets een Figma bestand mee. Ik moest op basis van dit bestand mijn ticket uitwerken en het pixel perfect namaken. Dit is hoe de bestanden er uit zien:
 

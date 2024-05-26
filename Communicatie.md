@@ -14,3 +14,14 @@ Verder heb ik hier ook een voorbeeld van hoe een projectmanager mij op kantoor v
 <img width="735" alt="image" src="https://github.com/modous/Stage/assets/34092733/7e4facc6-9023-42a1-92a7-d92a0899f87c">
 
 Ik heb toen de bug kunnen vinden(die hardcoded in onze codebase stond...) en hem de regel code gestuurd waar het fout ging en de juiste file waar deze code dus stond. 
+
+Hier nog een voorbeeld van hoe ik met een frontend developer uit Portugal (die voor een weekje mijn buddy was) communiceer over tickets en aangeef wat de stand van zaken zijn:
+
+<img width="720" alt="image" src="https://github.com/modous/Stage/assets/34092733/9b60d956-7b0b-4171-89fa-224684663c64">
+
+En hier pakken wij een priority ticket samen op en zoeken wij naar wat het probleem is:
+
+<img width="526" alt="image" src="https://github.com/modous/Stage/assets/34092733/c561bf92-c589-44ed-ae3b-21478ff7c218">
+
+
+<img width="667" alt="image" src="https://github.com/modous/Stage/assets/34092733/37751a73-dd55-4421-a4c9-6d6ea0374698">

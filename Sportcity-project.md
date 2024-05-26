@@ -57,6 +57,17 @@ De tickets voor het refactoren zijn alleen niet zo uitgebreid:
 
 # Ontwerpen
 
+## SportCity Sitemap
+>22-04-2024
+
+Ik heb voor de website van SportCity een sitemap gemaakt om een overzicht te creëren over hoe je bij elke pagina komt. Dit heeft mij veel geholpen bij het vinden van bepaalde pagina's maar ook kon je de structuur hiervan vinden in de code. 
+
+Zo ziet de sitemap er uit:
+
+<img width="769" alt="image" src="https://github.com/modous/Stage/assets/34092733/8cf43d71-cf88-4cac-a746-12f111585f88">
+
+
+
 ## Figma designs
 >22-04-2024
 

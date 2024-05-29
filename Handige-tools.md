@@ -10,3 +10,10 @@ wanneer je position absolute gebruikt op een child element en je hem een bepaald
 <img width="1920" alt="image" src="https://github.com/modous/Stage/assets/34092733/2894723b-b5b3-42b0-b2f9-72940644d981">
 
 Hier de url: https://jsfiddle.net/8qvc93pa/7/
+
+# SLick slider
+>29-05-2024
+
+We gebruiken de slick slider library om een image carousel te maken. 
+
+https://kenwheeler.github.io/slick/

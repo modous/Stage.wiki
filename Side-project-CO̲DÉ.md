@@ -1,4 +1,4 @@
-# Shopify Webshop CO̲DÉ 
+# Shopify Webshop
 >30-05-2024
 
 Mijn neefjes wouden een kledingmerk beginnen en hebben toen designs gemaakt en deze laten produceren in het buitenland. Ze hebben mij toen gevraagd een website te maken zodat ze de kleding online konden gaan verkopen. Ik ben toen gaan kijken wat het handigst was aangezien ik hier niet veel tijd voor aan kon gaan besteden. Ik ben toen gaan kiezen om deze webshop te gaan maken met Shopify. Dit is een platform waar je aan de hand van templates en building blocks je website best snel in elkaar kan zetten. Ook is er de mogelijkheid om zelf code te schrijven en die toe te voegen aan in template. Ik heb zo bepaalde styling er uit kunnen halen en ook kunnen toevoegen dat normaal gesproken niet kan. 

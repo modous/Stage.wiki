@@ -53,6 +53,12 @@ De tickets voor het refactoren zijn alleen niet zo uitgebreid:
 ![image](https://github.com/modous/Stage/assets/34092733/005bcbfc-25a0-40cd-b547-06f5d1c024e3)
 
 
+Hier een voorbeeld van hoe ik zelf een ticket heb aangemaakt omdat ik na het testen er achter kwam dat de performance erg slecht was op de SportCity website:
+
+<img width="1434" alt="image" src="https://github.com/modous/Stage/assets/34092733/f8d38a24-ff33-469f-b23e-75dd3d333eef">
+
+
+
 
 
 # Ontwerpen

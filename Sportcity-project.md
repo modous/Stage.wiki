@@ -57,7 +57,7 @@ Hier een voorbeeld van hoe ik zelf een ticket heb aangemaakt omdat ik na het tes
 
 <img width="1434" alt="image" src="https://github.com/modous/Stage/assets/34092733/f8d38a24-ff33-469f-b23e-75dd3d333eef">
 
-
+Hier gaan we tijdens de refinement sessie naar kijken en de gezamenlijk kijken naar wat er moet gebeuren om dit probleem op te lossen.
 
 
 

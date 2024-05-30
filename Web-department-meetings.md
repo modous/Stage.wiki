@@ -91,3 +91,51 @@ Provides an autocomplete interface for input elements. Each list contains a set 
 ```
 
 <img width="1440" alt="image" src="https://github.com/modous/Stage/assets/34092733/54ba80fd-6a52-489c-b83c-b4c94bf3e0a6">
+
+
+# Montage presenting web department meeting
+>29-05-2024
+
+Today Montaga wanted to show something about conditional types in typescript:
+
+<img width="822" alt="image" src="https://github.com/modous/Stage/assets/34092733/4a706445-72d7-4bc2-9103-782febf9798d">
+
+Hier is de code die ze heeft laten zien:
+
+```typescript
+type Props = {
+  userName: string;
+} & (AdminProps | UserProps);
+
+type AdminProps = {
+  userRole: "admin";
+  permission: "read" | "write" | "delete";
+};
+
+type UserProps = {
+  userRole: "user";
+  subscription: "basic" | "premium";
+};
+
+export default function Child(props: Props) {
+  const { userName, userRole } = props;
+
+  return (
+    <div>
+      <div>User Name: {userName}</div>
+      <div>User Role: {userRole}</div>
+
+      {props.userRole === "admin" && <div>Permission: {props.permission}</div>}
+
+      {props.userRole === "user" && (
+        <div>Subscription: {props.subscription}</div>
+      )}
+    </div>
+  );
+}
+```
+
+Link to Codesandbox: https://codesandbox.io/p/sandbox/advanced-typescript-v7t7gl?file=%2Fsrc%2Findex.tsx
+
+
+

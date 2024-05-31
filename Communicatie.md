@@ -34,6 +34,6 @@ En hier pakken wij een priority ticket samen op en zoeken wij naar wat het probl
 
 Elke maand presenteren we aan alle medewerkers van Move waar wij de afgelopen maand aan hebben gewerkt en wat er de komende tijd gaat veranderen of waar we aan gaan werken. Elke maand moet ik dan ook een presentatie geven over wat ik gedaan heb de afgelopen maand. Zo ziet mijn slide in de presentatie er uit:
 
-<img width="1440" alt="image" src="https://github.com/modous/Stage/assets/34092733/05f21b58-6c9d-43c0-a570-427fa9314a3b">
+<img width="1434" alt="image" src="https://github.com/modous/Stage/assets/34092733/3fc24f0d-836b-40bd-a9b8-88ab812e0c56">
 
 

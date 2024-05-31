@@ -25,3 +25,15 @@ En hier pakken wij een priority ticket samen op en zoeken wij naar wat het probl
 
 
 <img width="667" alt="image" src="https://github.com/modous/Stage/assets/34092733/37751a73-dd55-4421-a4c9-6d6ea0374698">
+
+# Monthly Amsterdam meeting
+>31-05-2024
+
+<img width="986" alt="image" src="https://github.com/modous/Stage/assets/34092733/2426f6eb-a60f-4cb6-b59f-b8b3a328fcf0">
+
+
+Elke maand presenteren we aan alle medewerkers van Move waar wij de afgelopen maand aan hebben gewerkt en wat er de komende tijd gaat veranderen of waar we aan gaan werken. Elke maand moet ik dan ook een presentatie geven over wat ik gedaan heb de afgelopen maand. Zo ziet mijn slide in de presentatie er uit:
+
+<img width="1440" alt="image" src="https://github.com/modous/Stage/assets/34092733/05f21b58-6c9d-43c0-a570-427fa9314a3b">
+
+

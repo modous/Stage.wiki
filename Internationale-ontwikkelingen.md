@@ -53,4 +53,10 @@ Ook gebruik ik ChatGPT om de nieuwste weetjes van bijvoorbeeld nextjs of javascr
 <img width="823" alt="image" src="https://github.com/modous/Stage/assets/34092733/123e259b-61be-4042-9362-8065e6315168">
 
 
+# Blogs
+
+Verder lees ik vaak blogs over hoe dingen werken met next. Ik wou bijvoorbeeld weten hoe de next/image component precies werkte en heb toen deze blog gelezen https://medium.com/eincode/how-to-use-next-js-image-component-dfbf3725b12
+
+
+
 

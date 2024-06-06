@@ -645,6 +645,251 @@ Voor de rest heb ik alles gestyled zodat ze er op de juiste manier uit zien:
 
 
 
+## Feature improve performance
+> 05-06-2024
+
+Ik heb een Lighthouse test gedaan op de sportcity website en kwam er achter dat de performance score erg laag was. Ik heb hierna een ticket gemaakt en samen met Jaer gekeken naar wat er verbeterd kon worden. Hier de lijst waar ik aan zou werken:
+
+<img width="527" alt="image" src="https://github.com/modous/Stage/assets/34092733/bf102c09-0cce-4496-8d8f-2f1c7d726774">
+
+Het grootste probleem was dat we niet de next/image gebruikten voor de images maar een eigen component. Hierdoor werden images niet geoptimaliseerd en werden de images als grote images ingeladen terwijl we ze klein laten zien.
+
+Ik heb toen met Jaer besproken dat het handig was als ik een image component zou maken die specifiek gebruikt zouden worden voor images die van Contentful komen. Ik heb eerst in een eigen project getest hoe ik de juiste image grootte op kon halen en heb ik alle properties van de next/image getest om te kijken wat wat doet. Dit is hoe mijn project er uit ziet na het opzetten van next.js:
+
+<img width="239" alt="image" src="https://github.com/modous/Stage/assets/34092733/47cd6b11-b5fc-4863-8660-11c54ddb9770">
+
+ik heb eerst een contentfulImage component aangemaakt en daar alle properties opgehaald van next/image:
+
+```typescript
+import NextImage, { ImageLoaderProps } from "next/image";
+import { ComponentProps } from "react";
+
+interface ContentfulImageProps
+  extends Omit<ComponentProps<typeof NextImage>, "loader"> {}
+```
+
+Ook heb ik de loader prop gebruikt om een functie te schrijven. Ik laad hiermee de image op een bepaalde manier in:
+
+```typescript
+const imageLoader = ({ src, width, quality }: ImageLoaderProps): string => {
+  return `https://images.ctfassets.net/bian31qh2p30/51mxUP4wDUeLUrKvb6K8YY/f4d36504c48870a53295a324409c2232/${src}?fm=webp&w=${width}&q=${
+    quality || 75
+  }`;
+};
+```
+
+Dit is hoe ik de component export en alle props meegeef aan de NextImage:
+
+```typescript
+export const ContentfulImage = ({
+  src,
+  alt,
+  width,
+  height,
+  ...props
+}: ContentfulImageProps) => {
+  return (
+    <NextImage
+      src={src}
+      alt={alt}
+      width={width}
+      height={height}
+      loader={imageLoader}
+      {...props}
+    />
+  );
+};
+```
+
+
+
+Hier nog de hele component:
+
+```typescript
+import NextImage, { ImageLoaderProps } from "next/image";
+import { ComponentProps } from "react";
+
+interface ContentfulImageProps
+  extends Omit<ComponentProps<typeof NextImage>, "loader"> {}
+
+const imageLoader = ({ src, width, quality }: ImageLoaderProps): string => {
+  return `https://images.ctfassets.net/bian31qh2p30/51mxUP4wDUeLUrKvb6K8YY/f4d36504c48870a53295a324409c2232/${src}?fm=webp&w=${width}&q=${
+    quality || 75
+  }`;
+};
+
+export const ContentfulImage = ({
+  src,
+  alt,
+  width,
+  height,
+  ...props
+}: ContentfulImageProps) => {
+  return (
+    <NextImage
+      src={src}
+      alt={alt}
+      width={width}
+      height={height}
+      loader={imageLoader}
+      {...props}
+    />
+  );
+};
+
+```
+
+In de page file gebruik ik use client omdat ik een functie niet vanuit de server naar de client kan sturen. Door gebruik te maken van use client maak ik dus gebruik van de functie(loader) in de client waardoor het nu wel werkt. Voor de rest laat ik een paar images zien met allemaal andere objectFit props. Hiermee wou ik testen hoe elke image er uit zag en welke ik nodig zou moeten hebben:
+
+```typescript
+"use client";
+import Image from "next/image";
+import styles from "./page.module.scss";
+import { ContentfulImage } from "./ContentfulImage";
+
+export default function Home() {
+  return (
+    <main className={styles.main}>
+      <div
+        className="pt-2"
+        style={{ position: "relative", width: "50vw", height: "66.66vw" }}
+      >
+        <Image
+          src="/home_header_DEF.png"
+          alt="hi"
+          layout="fill"
+          objectFit="fill"
+        />
+      </div>
+
+      <div
+        className="pt-2"
+        style={{ position: "relative", width: "50vw", height: "66.66vw" }}
+      >
+        <Image
+          src="/home_header_DEF.png"
+          alt="hi"
+          layout="fill"
+          objectFit="contain"
+        />
+      </div>
+
+      <div
+        className="pt-2"
+        style={{ position: "relative", width: "50vw", height: "66.66vw" }}
+      >
+        <Image
+          src="/home_header_DEF.png"
+          alt="hi"
+          layout="fill"
+          objectFit="cover"
+        />
+      </div>
+
+      <div
+        className="pt-2"
+        style={{ position: "relative", width: "50vw", height: "66.66vw" }}
+      >
+        <Image
+          src="/home_header_DEF.png"
+          alt="hi"
+          layout="fill"
+          objectFit="none"
+        />
+      </div>
+
+      <div
+        className="pt-2"
+        style={{ position: "relative", width: "50vw", height: "66.66vw" }}
+      >
+        <Image
+          src="/home_header_DEF.png"
+          alt="hi"
+          layout="fill"
+          objectFit="scale down"
+        />
+      </div>
+
+      <h1 style={{ padding: "50px" }}>---CONTENTFUL IMAGE COMPONENTS:---</h1>
+
+      {/* Basic Image with required props */}
+      <div
+        className="pt-2"
+        style={{ position: "relative", width: "50vw", height: "66.66vw" }}
+      >
+        <ContentfulImage
+          src={"home_header_DEF.png"}
+          alt={"Yoga Background"}
+          objectFit="fill"
+          layout="fill"
+        />
+      </div>
+
+      <div
+        className="pt-2"
+        style={{ position: "relative", width: "50vw", height: "66.66vw" }}
+      >
+        <ContentfulImage
+          src={"home_header_DEF.png"}
+          alt={"Yoga Background"}
+          objectFit="contain"
+          layout="fill"
+        />
+      </div>
+
+      <div
+        className="pt-2"
+        style={{ position: "relative", width: "50vw", height: "66.66vw" }}
+      >
+        <ContentfulImage
+          src={"home_header_DEF.png"}
+          alt={"Yoga Background"}
+          objectFit="cover"
+          layout="fill"
+        />
+      </div>
+
+      <div
+        className="pt-2"
+        style={{ position: "relative", width: "50vw", height: "66.66vw" }}
+      >
+        <ContentfulImage
+          src={"home_header_DEF.png"}
+          alt={"Yoga Background"}
+          objectFit="scale down"
+          layout="fill"
+        />
+      </div>
+```
+
+Zo ziet de test pagina er uit:
+
+<img width="791" alt="image" src="https://github.com/modous/Stage/assets/34092733/cd40a3c6-112c-4678-9b0f-a3a55db08be7">
+
+
+Ik heb daarna de contentfulImage component gemaakt in de SportCity project die ziet er zo uit:
+
+```typescript
+import NextImage, { ImageLoaderProps } from 'next/image';
+import { ComponentProps } from 'react';
+
+interface ContentfulImageProps
+  extends Omit<ComponentProps<typeof NextImage>, 'loader'> {}
+
+const imageLoader = ({ src, width, quality }: ImageLoaderProps): string => {
+  return `${src}?fm=webp&w=${width}&q=${quality || 100}`;
+};
+
+export const ContentfulImage = ({
+  src,
+  alt,
+  ...props
+}: ContentfulImageProps) => {
+  return <NextImage src={src} alt={alt} loader={imageLoader} {...props} />;
+};
+```
+
+
 
 
 

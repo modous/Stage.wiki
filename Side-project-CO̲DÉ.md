@@ -37,6 +37,20 @@ Ook heb ik verschillende producten moeten aanmaken en toevoegen aan zelf gemaakt
 
 
 
-
-
 Hier de live website: https://cleducode.com/
+
+
+## Google Search Console
+>07-06-2024
+
+Ik heb mijn website geverifieerd bij google search console zodat google mijn website beter kan crawlen:
+
+<img width="566" alt="image" src="https://github.com/modous/Stage/assets/34092733/a089b1f5-1cb0-49b0-8058-d359d29d54b2">
+
+Wat google dus doet is ze hebben bots die voor hun URL's langsgaan en toevoegen aan de Google Index. Er wordt data opgehaald zoals icons en teksten. Hierdoor wordt de google search engine verbeterd en komt jouw website eerder naar boven als je er op zoekt. Er wordt gecheckt op accessibility, responsiveness, performance en andere dingen en je website krijgt op basis daarvan een positie in de search lijst van google. Dus hoe hoger je score is hoe makkelijker je website te vinden is.
+
+Ik heb het met de HTML Tag manier gedaan. Hiervoor hoefde ik alleen een meta tag toe te voegen in mijn theme.liquid bestand die ik kreeg van Google Search console:
+
+<img width="776" alt="image" src="https://github.com/modous/Stage/assets/34092733/047c4442-9db3-40a7-8caa-2ee9ab7e0c0f">
+
+

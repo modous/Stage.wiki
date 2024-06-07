@@ -12,6 +12,9 @@ Hier een voorbeeld van hoe je de code kan bewerken in shopify:
 
 <img width="1440" alt="image" src="https://github.com/modous/Stage/assets/34092733/12f607f2-88b9-4890-a97d-afcd9482f882">
 
+Je kan ook heel gemakkelijk CSS toevoegen aan een bepaalde item in je website. Zo heb ik bijvoorbeeld mijn slideshow aangepast en de button:
+
+<img width="1388" alt="image" src="https://github.com/modous/Stage/assets/34092733/9aa827f5-e643-4c00-8196-c7142f842852">
 
 
 Hier een voorbeeld van hoe je een losse pagina aan kan maken in het beheer centrum van shopify: 

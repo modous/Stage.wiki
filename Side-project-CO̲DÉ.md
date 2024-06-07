@@ -56,7 +56,7 @@ Ik heb het met de HTML Tag manier gedaan. Hiervoor hoefde ik alleen een meta tag
 
 <img width="776" alt="image" src="https://github.com/modous/Stage/assets/34092733/047c4442-9db3-40a7-8caa-2ee9ab7e0c0f">
 
-## Clothing Designs
+## Clothing Designs Canva
 >07-06-2024
 
 Ik heb voor ons bedrijf ook kleding designs gemaakt, die zien er zo uit:

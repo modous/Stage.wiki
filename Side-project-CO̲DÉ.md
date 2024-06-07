@@ -56,4 +56,16 @@ Ik heb het met de HTML Tag manier gedaan. Hiervoor hoefde ik alleen een meta tag
 
 <img width="776" alt="image" src="https://github.com/modous/Stage/assets/34092733/047c4442-9db3-40a7-8caa-2ee9ab7e0c0f">
 
+## Clothing Designs
+>07-06-2024
+
+Ik heb voor ons bedrijf ook kleding designs gemaakt, die zien er zo uit:
+
+![image](https://github.com/modous/Stage/assets/34092733/25b7cf7e-9ca8-41ea-8482-ae05dc1e07b4)
+
+
+![image](https://github.com/modous/Stage/assets/34092733/5f2b80f8-20e1-418b-8783-5107cd3852e9)
+
+
+
 
